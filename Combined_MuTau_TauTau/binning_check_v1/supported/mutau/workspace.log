@@ -1,0 +1,72 @@
+============================================================
+Analyzing bin errors for: prop_binmutau
+Poisson cut-off: 10
+Processes excluded for sums: sinal
+============================================================
+Bin        Contents        Error           Notes                         
+0          64.542936       8.174126        total sum                     
+0          64.542936       8.174126        excluding marked processes    
+0          62.000000       7.874008        Unweighted events, alpha=1.041015
+  => Total parameter prop_binmutau_bin0[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+1          229.760780      12.535607       total sum                     
+1          229.760780      12.535607       excluding marked processes    
+1          336.000000      18.330303       Unweighted events, alpha=0.683812
+  => Total parameter prop_binmutau_bin1[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+2          291.181648      13.648849       total sum                     
+2          291.181648      13.648849       excluding marked processes    
+2          455.000000      21.330729       Unweighted events, alpha=0.639960
+  => Total parameter prop_binmutau_bin2[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+3          368.508156      13.436654       total sum                     
+3          368.508156      13.436654       excluding marked processes    
+3          752.000000      27.422618       Unweighted events, alpha=0.490037
+  => Total parameter prop_binmutau_bin3[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+4          291.348984      10.159177       total sum                     
+4          291.348984      10.159177       excluding marked processes    
+4          822.000000      28.670542       Unweighted events, alpha=0.354439
+  => Total parameter prop_binmutau_bin4[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+5          174.059526      7.946690        total sum                     
+5          174.059515      7.946690        excluding marked processes    
+5          480.000000      21.908902       Unweighted events, alpha=0.362624
+  => Total parameter prop_binmutau_bin5[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+6          88.338071       6.445340        total sum                     
+6          88.338024       6.445340        excluding marked processes    
+6          188.000000      13.711309       Unweighted events, alpha=0.469883
+  => Total parameter prop_binmutau_bin6[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+7          36.276682       4.804753        total sum                     
+7          36.276571       4.804753        excluding marked processes    
+7          57.000000       7.549834        Unweighted events, alpha=0.636433
+  => Total parameter prop_binmutau_bin7[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+8          27.960764       4.205932        total sum                     
+8          27.960483       4.205932        excluding marked processes    
+8          44.000000       6.633250        Unweighted events, alpha=0.635472
+  => Total parameter prop_binmutau_bin8[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+9          35.095597       4.758770        total sum                     
+9          35.095126       4.758770        excluding marked processes    
+9          54.000000       7.348469        Unweighted events, alpha=0.649918
+  => Total parameter prop_binmutau_bin9[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+10         24.252676       3.295791        total sum                     
+10         24.251637       3.295791        excluding marked processes    
+10         54.000000       7.348469        Unweighted events, alpha=0.449124
+  => Total parameter prop_binmutau_bin10[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+11         28.739995       3.785878        total sum                     
+11         28.734623       3.785878        excluding marked processes    
+11         58.000000       7.615773        Unweighted events, alpha=0.495517
+  => Total parameter prop_binmutau_bin11[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+12         12.558099       2.365676        total sum                     
+12         12.486047       2.365676        excluding marked processes    
+12         28.000000       5.291503        Unweighted events, alpha=0.448504
+  => Total parameter prop_binmutau_bin12[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+Channel mutau will use autoMCStats with settings: event-threshold=10, include-signal=0, hist-mode=1

@@ -1,0 +1,52 @@
+{
+  "policy": "plot_m_double_arm_v1",
+  "weights": "/eos/home-m/mblancco/tau_analysis/TauTau_Channel/dataset/weights/TMVAClassification_BDT.weights.xml",
+  "weights_sha256": "bd290982dd3d6d588657ec05a4faf340c247a7f7134a466afad0c6fc97a18cec",
+  "samples": {
+    "data": {
+      "input_entries": 921,
+      "accepted_entries": 243,
+      "sum_weights": 243.0,
+      "input_file": "/eos/user/m/mblancco/samples_2018_tautau/final_samples/Data_2018_UL_TauTau_TauPD_merged.root",
+      "mass_visible": 240.0,
+      "mass_with_flow": 243.0,
+      "bdt_yield": 243.0
+    },
+    "qcd": {
+      "input_entries": 187,
+      "accepted_entries": 40,
+      "sum_weights": 40.0,
+      "input_file": "/eos/user/m/mblancco/samples_2018_tautau/final_samples/QCD_2018_UL_TauTau_TauPD_merged.root",
+      "mass_visible": 40.0,
+      "mass_with_flow": 40.0,
+      "bdt_yield": 40.0
+    },
+    "dy": {
+      "input_entries": 562,
+      "accepted_entries": 562,
+      "sum_weights": 178.09068711399098,
+      "input_file": "/eos/user/m/mblancco/samples_2018_tautau/final_samples/DY_2018_UL_TauTau_TauSel_merged_pileup_protons_TauPD.root",
+      "mass_visible": 177.54384206906997,
+      "mass_with_flow": 178.09068711399055,
+      "bdt_yield": 178.09068711399067
+    },
+    "ttjets": {
+      "input_entries": 451,
+      "accepted_entries": 451,
+      "sum_weights": 12.13243139212175,
+      "input_file": "/eos/user/m/mblancco/samples_2018_tautau/final_samples/ttjets_2018_UL_TauTau_merged_pileup_protons_TauPD.root",
+      "mass_visible": 12.132431392121745,
+      "mass_with_flow": 12.132431392121745,
+      "bdt_yield": 12.132431392121749
+    },
+    "signal": {
+      "input_entries": 20945,
+      "accepted_entries": 20945,
+      "sum_weights": 0.13461590974723497,
+      "input_file": "/eos/home-m/mblancco/tau_analysis/TauTau_Channel/TauTau_sinal_SM_2018_july.root",
+      "mass_visible": 0.13133370750801684,
+      "mass_with_flow": 0.13461590974723603,
+      "bdt_yield": 0.13461590974723608
+    }
+  }
+}

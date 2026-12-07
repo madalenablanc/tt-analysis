@@ -177,8 +177,15 @@ def fill_histograms():
             # ── Require one proton on each arm (mirrors save_shapes.cpp) ──────
             # Direct attribute access is the safe PyROOT way for vector branches
             if has_protons:
+                try:
+                    arms, xis = tree.proton_multi_arm, tree.proton_multi_xi
+                except AttributeError:
+                    # Chained sample where this particular entry's source file
+                    # is missing the proton branches even though GetBranch()
+                    # found them elsewhere in the chain.
+                    continue
                 xi1, xi2 = -1.0, -1.0
-                for arm, xi in zip(tree.proton_multi_arm, tree.proton_multi_xi):
+                for arm, xi in zip(arms, xis):
                     if arm == 0 and xi1 < 0:
                         xi1 = float(xi)
                     if arm == 1 and xi2 < 0:

@@ -1,0 +1,1063 @@
+
+==> Start TMVAClassification
+--- TMVAClassification       : Using input BKG chain: /eos/user/m/mblancco/samples_2018_tautau/final_samples/DY_2018_UL_TauTau_TauSel_merged_pileup_protons_TauPD.root, /eos/user/m/mblancco/samples_2018_tautau/final_samples/ttjets_2018_UL_TauTau_merged_pileup_protons_TauPD.root, /eos/user/m/mblancco/samples_2018_tautau/final_samples/QCD_2018_UL_TauTau_TauPD_merged.root (1200 entries)
+--- TMVAClassification       : Using input SIGNAL file: root://eoshome-m.cern.ch//eos/user/m/mblancco/tau_analysis/TauTau_Channel/TauTau_sinal_SM_2018_july.root
+--- TMVAClassification       : Derived signal events kept/skipped = 20945/0
+--- TMVAClassification       : Derived background events kept/skipped = 1053/147
+DataSetInfo              : [dataset] : Added class "Signal"
+DataSetInfo              : [dataset] : Added class "Background"
+                         : Add Tree signal_tmva of type Signal with 20945 events
+                         : Add Tree background_tmva of type Background with 1053 events
+Factory                  : Booking method: [1mCuts[0m
+                         : 
+                         : Use optimization method: "Monte Carlo"
+                         : Use efficiency computation method: "Event Selection"
+                         : Use "FSmart" cuts for variable: 'sist_acop'
+                         : Use "FSmart" cuts for variable: 'sist_pt'
+                         : Use "FSmart" cuts for variable: 'sist_mass'
+                         : Use "FSmart" cuts for variable: 'sist_rap'
+                         : Use "FSmart" cuts for variable: 'met_pt'
+                         : Use "FSmart" cuts for variable: 'mass_match'
+                         : Use "FSmart" cuts for variable: 'rap_match'
+Factory                  : Booking method: [1mLikelihood[0m
+                         : 
+Factory                  : Booking method: [1mPDERS[0m
+                         : 
+Factory                  : Booking method: [1mFisher[0m
+                         : 
+Factory                  : Booking method: [1mMLP[0m
+                         : 
+MLP                      : [dataset] : Create Transformation "N" with events from all classes.
+                         : 
+                         : Transformation, Variable selection : 
+                         : Input : variable 'sist_acop' <---> Output : variable 'sist_acop'
+                         : Input : variable 'sist_pt' <---> Output : variable 'sist_pt'
+                         : Input : variable 'sist_mass' <---> Output : variable 'sist_mass'
+                         : Input : variable 'sist_rap' <---> Output : variable 'sist_rap'
+                         : Input : variable 'met_pt' <---> Output : variable 'met_pt'
+                         : Input : variable 'mass_match' <---> Output : variable 'mass_match'
+                         : Input : variable 'rap_match' <---> Output : variable 'rap_match'
+MLP                      : Building Network. 
+                         : Initializing weights
+Factory                  : Booking method: [1mBDT[0m
+                         : 
+                         : Rebuilding Dataset dataset
+                         : Building event vectors for type 2 Signal
+                         : Dataset[dataset] :  create input formulas for tree signal_tmva
+                         : Building event vectors for type 2 Background
+                         : Dataset[dataset] :  create input formulas for tree background_tmva
+DataSetFactory           : [dataset] : Number of events in input trees
+                         : 
+                         : 
+                         : Number of training and testing events
+                         : ---------------------------------------------------------------------------
+                         : Signal     -- training events            : 2500
+                         : Signal     -- testing events             : 18445
+                         : Signal     -- training and testing events: 20945
+                         : Background -- training events            : 600
+                         : Background -- testing events             : 453
+                         : Background -- training and testing events: 1053
+                         : 
+DataSetInfo              : Correlation matrix (Signal):
+                         : -----------------------------------------------------------------------------
+                         :             sist_acop sist_pt sist_mass sist_rap  met_pt mass_match rap_match
+                         :  sist_acop:    +1.000  +0.041    +0.170   +0.003  +0.064     +0.084    -0.004
+                         :    sist_pt:    +0.041  +1.000    +0.201   -0.019  +0.933     +0.017    -0.090
+                         :  sist_mass:    +0.170  +0.201    +1.000   -0.076  +0.165     +0.564    -0.088
+                         :   sist_rap:    +0.003  -0.019    -0.076   +1.000  -0.039     -0.222    +0.706
+                         :     met_pt:    +0.064  +0.933    +0.165   -0.039  +1.000     -0.012    -0.109
+                         : mass_match:    +0.084  +0.017    +0.564   -0.222  -0.012     +1.000    -0.159
+                         :  rap_match:    -0.004  -0.090    -0.088   +0.706  -0.109     -0.159    +1.000
+                         : -----------------------------------------------------------------------------
+DataSetInfo              : Correlation matrix (Background):
+                         : -----------------------------------------------------------------------------
+                         :             sist_acop sist_pt sist_mass sist_rap  met_pt mass_match rap_match
+                         :  sist_acop:    +1.000  -0.784    +0.526   -0.002  -0.025     +0.271    +0.004
+                         :    sist_pt:    -0.784  +1.000    -0.156   +0.034  +0.445     -0.135    +0.015
+                         :  sist_mass:    +0.526  -0.156    +1.000   +0.080  +0.207     +0.498    +0.075
+                         :   sist_rap:    -0.002  +0.034    +0.080   +1.000  +0.009     +0.139    +0.957
+                         :     met_pt:    -0.025  +0.445    +0.207   +0.009  +1.000     -0.017    -0.016
+                         : mass_match:    +0.271  -0.135    +0.498   +0.139  -0.017     +1.000    +0.192
+                         :  rap_match:    +0.004  +0.015    +0.075   +0.957  -0.016     +0.192    +1.000
+                         : -----------------------------------------------------------------------------
+DataSetFactory           : [dataset] :  
+                         : 
+Factory                  : [1mTrain all methods[0m
+Factory                  : [dataset] : Create Transformation "I" with events from all classes.
+                         : 
+                         : Transformation, Variable selection : 
+                         : Input : variable 'sist_acop' <---> Output : variable 'sist_acop'
+                         : Input : variable 'sist_pt' <---> Output : variable 'sist_pt'
+                         : Input : variable 'sist_mass' <---> Output : variable 'sist_mass'
+                         : Input : variable 'sist_rap' <---> Output : variable 'sist_rap'
+                         : Input : variable 'met_pt' <---> Output : variable 'met_pt'
+                         : Input : variable 'mass_match' <---> Output : variable 'mass_match'
+                         : Input : variable 'rap_match' <---> Output : variable 'rap_match'
+TFHandler_Factory        :   Variable          Mean          RMS   [        Min          Max ]
+                         : ---------------------------------------------------------------------
+                         :  sist_acop:     0.96233     0.15592   [   0.0012823      1.0000 ]
+                         :    sist_pt:      91.788      87.784   [     0.24336      787.22 ]
+                         :  sist_mass:      557.10      259.17   [      54.277      1930.1 ]
+                         :   sist_rap:   -0.047468     0.50384   [     -1.9876      1.9612 ]
+                         :     met_pt:      100.02      89.230   [      2.0057      830.67 ]
+                         : mass_match:     -384.94      337.05   [     -1812.6      974.51 ]
+                         :  rap_match:     0.10068     0.50301   [     -2.3324      2.4104 ]
+                         : ---------------------------------------------------------------------
+                         : Ranking input variables (method unspecific)...
+IdTransformation         : Ranking result (top variable is best ranked)
+                         : ----------------------------------------------------
+                         : Rank : Variable                    : Separation
+                         : ----------------------------------------------------
+                         :    1 : Central system acoplanarity : 5.072e-01
+                         :    2 : Invariant Mass              : 3.633e-01
+                         :    3 : Rapidity matching           : 3.417e-01
+                         :    4 : Sistem Rapidity             : 2.735e-01
+                         :    5 : Invariant Mass Matching     : 2.579e-01
+                         :    6 : Missing Energy              : 8.877e-02
+                         :    7 : Total Momentum              : 5.714e-02
+                         : ----------------------------------------------------
+Factory                  : Train method: Cuts for Classification
+                         : 
+FitterBase               : <MCFitter> Sampling, please be patient ...
+0%, time left: unknown
+<WARNING>                : Negative background efficiency found and set to 0. This is probably due to many events with negative weights in a certain cut-region.
+7%, time left: 1 sec
+13%, time left: 1 sec
+19%, time left: 1 sec
+25%, time left: 0 sec
+32%, time left: 0 sec
+38%, time left: 0 sec
+44%, time left: 0 sec
+50%, time left: 0 sec
+57%, time left: 0 sec
+63%, time left: 0 sec
+69%, time left: 0 sec
+75%, time left: 0 sec
+82%, time left: 0 sec
+88%, time left: 0 sec
+94%, time left: 0 sec
+                         : Elapsed time: 1.31 sec                           
+                         : ----------------------------------------------
+Cuts                     : Cut values for requested signal efficiency: 0.1
+                         : Corresponding background efficiency       : 0
+                         : Transformation applied to input variables : None
+                         : ----------------------------------------------
+                         : Cut[ 0]:    0.57116 <  sist_acop <=      1e+30
+                         : Cut[ 1]:     -1e+30 <    sist_pt <=    632.302
+                         : Cut[ 2]:     854.23 <  sist_mass <=      1e+30
+                         : Cut[ 3]:  -0.341403 <   sist_rap <=      1e+30
+                         : Cut[ 4]:    13.9734 <     met_pt <=      1e+30
+                         : Cut[ 5]:    -660.98 < mass_match <=      1e+30
+                         : Cut[ 6]:     -1e+30 <  rap_match <=   0.480233
+                         : ----------------------------------------------
+                         : ----------------------------------------------
+Cuts                     : Cut values for requested signal efficiency: 0.2
+                         : Corresponding background efficiency       : 0.00148821
+                         : Transformation applied to input variables : None
+                         : ----------------------------------------------
+                         : Cut[ 0]:    0.66044 <  sist_acop <=      1e+30
+                         : Cut[ 1]:     -1e+30 <    sist_pt <=    488.062
+                         : Cut[ 2]:    203.188 <  sist_mass <=      1e+30
+                         : Cut[ 3]: -0.0187954 <   sist_rap <=      1e+30
+                         : Cut[ 4]:    63.2616 <     met_pt <=      1e+30
+                         : Cut[ 5]:   -889.652 < mass_match <=      1e+30
+                         : Cut[ 6]:     -1e+30 <  rap_match <=   0.404394
+                         : ----------------------------------------------
+                         : ----------------------------------------------
+Cuts                     : Cut values for requested signal efficiency: 0.3
+                         : Corresponding background efficiency       : 0.010817
+                         : Transformation applied to input variables : None
+                         : ----------------------------------------------
+                         : Cut[ 0]:   0.520242 <  sist_acop <=      1e+30
+                         : Cut[ 1]:     -1e+30 <    sist_pt <=    492.833
+                         : Cut[ 2]:    500.557 <  sist_mass <=      1e+30
+                         : Cut[ 3]:  -0.509842 <   sist_rap <=      1e+30
+                         : Cut[ 4]:    9.39552 <     met_pt <=      1e+30
+                         : Cut[ 5]:   -316.246 < mass_match <=      1e+30
+                         : Cut[ 6]:     -1e+30 <  rap_match <=   0.350028
+                         : ----------------------------------------------
+                         : ----------------------------------------------
+Cuts                     : Cut values for requested signal efficiency: 0.4
+                         : Corresponding background efficiency       : 0.0170175
+                         : Transformation applied to input variables : None
+                         : ----------------------------------------------
+                         : Cut[ 0]:   0.689264 <  sist_acop <=      1e+30
+                         : Cut[ 1]:     -1e+30 <    sist_pt <=    415.747
+                         : Cut[ 2]:    417.591 <  sist_mass <=      1e+30
+                         : Cut[ 3]:    -0.3578 <   sist_rap <=      1e+30
+                         : Cut[ 4]:    30.2497 <     met_pt <=      1e+30
+                         : Cut[ 5]:   -964.183 < mass_match <=      1e+30
+                         : Cut[ 6]:     -1e+30 <  rap_match <=   0.310654
+                         : ----------------------------------------------
+                         : ----------------------------------------------
+Cuts                     : Cut values for requested signal efficiency: 0.5
+                         : Corresponding background efficiency       : 0.0691399
+                         : Transformation applied to input variables : None
+                         : ----------------------------------------------
+                         : Cut[ 0]:   0.953964 <  sist_acop <=      1e+30
+                         : Cut[ 1]:     -1e+30 <    sist_pt <=    645.275
+                         : Cut[ 2]:    463.615 <  sist_mass <=      1e+30
+                         : Cut[ 3]:   -1.52594 <   sist_rap <=      1e+30
+                         : Cut[ 4]:    42.1118 <     met_pt <=      1e+30
+                         : Cut[ 5]:   -1814.92 < mass_match <=      1e+30
+                         : Cut[ 6]:     -1e+30 <  rap_match <=   0.729833
+                         : ----------------------------------------------
+                         : ----------------------------------------------
+Cuts                     : Cut values for requested signal efficiency: 0.6
+                         : Corresponding background efficiency       : 0.0630293
+                         : Transformation applied to input variables : None
+                         : ----------------------------------------------
+                         : Cut[ 0]:   0.990047 <  sist_acop <=      1e+30
+                         : Cut[ 1]:     -1e+30 <    sist_pt <=    427.158
+                         : Cut[ 2]:    332.673 <  sist_mass <=      1e+30
+                         : Cut[ 3]:   -1.68878 <   sist_rap <=      1e+30
+                         : Cut[ 4]:    54.9023 <     met_pt <=      1e+30
+                         : Cut[ 5]:   -954.745 < mass_match <=      1e+30
+                         : Cut[ 6]:     -1e+30 <  rap_match <=    1.43196
+                         : ----------------------------------------------
+                         : ----------------------------------------------
+Cuts                     : Cut values for requested signal efficiency: 0.7
+                         : Corresponding background efficiency       : 0.148647
+                         : Transformation applied to input variables : None
+                         : ----------------------------------------------
+                         : Cut[ 0]:   0.561023 <  sist_acop <=      1e+30
+                         : Cut[ 1]:     -1e+30 <    sist_pt <=    496.287
+                         : Cut[ 2]:    380.562 <  sist_mass <=      1e+30
+                         : Cut[ 3]:   -1.84627 <   sist_rap <=      1e+30
+                         : Cut[ 4]:   -1.93708 <     met_pt <=      1e+30
+                         : Cut[ 5]:   -967.757 < mass_match <=      1e+30
+                         : Cut[ 6]:     -1e+30 <  rap_match <=   0.421595
+                         : ----------------------------------------------
+                         : ----------------------------------------------
+Cuts                     : Cut values for requested signal efficiency: 0.8
+                         : Corresponding background efficiency       : 0.158042
+                         : Transformation applied to input variables : None
+                         : ----------------------------------------------
+                         : Cut[ 0]:    0.68606 <  sist_acop <=      1e+30
+                         : Cut[ 1]:     -1e+30 <    sist_pt <=    749.269
+                         : Cut[ 2]:    365.649 <  sist_mass <=      1e+30
+                         : Cut[ 3]:  -0.985498 <   sist_rap <=      1e+30
+                         : Cut[ 4]:   -2.52267 <     met_pt <=      1e+30
+                         : Cut[ 5]:   -785.336 < mass_match <=      1e+30
+                         : Cut[ 6]:     -1e+30 <  rap_match <=    0.75583
+                         : ----------------------------------------------
+                         : ----------------------------------------------
+Cuts                     : Cut values for requested signal efficiency: 0.9
+                         : Corresponding background efficiency       : 0.597046
+                         : Transformation applied to input variables : None
+                         : ----------------------------------------------
+                         : Cut[ 0]:  0.0974345 <  sist_acop <=      1e+30
+                         : Cut[ 1]:     -1e+30 <    sist_pt <=    507.178
+                         : Cut[ 2]:    45.8811 <  sist_mass <=      1e+30
+                         : Cut[ 3]:   -1.38304 <   sist_rap <=      1e+30
+                         : Cut[ 4]:    16.4492 <     met_pt <=      1e+30
+                         : Cut[ 5]:   -832.641 < mass_match <=      1e+30
+                         : Cut[ 6]:     -1e+30 <  rap_match <=    2.04785
+                         : ----------------------------------------------
+                         : Elapsed time for training with 3100 events: 1.31 sec         
+Cuts                     : [dataset] : Evaluation of Cuts on training sample (3100 events)
+0%, time left: unknown
+7%, time left: 0 sec
+13%, time left: 0 sec
+19%, time left: 0 sec
+25%, time left: 0 sec
+32%, time left: 0 sec
+38%, time left: 0 sec
+44%, time left: 0 sec
+50%, time left: 0 sec
+57%, time left: 0 sec
+63%, time left: 0 sec
+69%, time left: 0 sec
+75%, time left: 0 sec
+82%, time left: 0 sec
+88%, time left: 0 sec
+94%, time left: 0 sec
+                         : Elapsed time for evaluation of 3100 events: 0.000695 sec       
+                         : Creating xml weight file: [0;36mdataset/weights/TMVAClassification_Cuts.weights.xml[0m
+                         : Creating standalone class: [0;36mdataset/weights/TMVAClassification_Cuts.class.C[0m
+                         : root://eoshome-m.cern.ch//eos/user/m/mblancco/tau_analysis/TauTau_Channel/Output_TMVA_tautau_2018.root:/dataset/Method_Cuts/Cuts
+Factory                  : Training finished
+                         : 
+Factory                  : Train method: Likelihood for Classification
+                         : 
+                         : 
+                         : [1m================================================================[0m
+                         : [1mH e l p   f o r   M V A   m e t h o d   [ Likelihood ] :[0m
+                         : 
+                         : [1m--- Short description:[0m
+                         : 
+                         : The maximum-likelihood classifier models the data with probability 
+                         : density functions (PDF) reproducing the signal and background
+                         : distributions of the input variables. Correlations among the 
+                         : variables are ignored.
+                         : 
+                         : [1m--- Performance optimisation:[0m
+                         : 
+                         : Required for good performance are decorrelated input variables
+                         : (PCA transformation via the option "VarTransform=Decorrelate"
+                         : may be tried). Irreducible non-linear correlations may be reduced
+                         : by precombining strongly correlated input variables, or by simply
+                         : removing one of the variables.
+                         : 
+                         : [1m--- Performance tuning via configuration options:[0m
+                         : 
+                         : High fidelity PDF estimates are mandatory, i.e., sufficient training 
+                         : statistics is required to populate the tails of the distributions
+                         : It would be a surprise if the default Spline or KDE kernel parameters
+                         : provide a satisfying fit to the data. The user is advised to properly
+                         : tune the events per bin and smooth options in the spline cases
+                         : individually per variable. If the KDE kernel is used, the adaptive
+                         : Gaussian kernel may lead to artefacts, so please always also try
+                         : the non-adaptive one.
+                         : 
+                         : All tuning parameters must be adjusted individually for each input
+                         : variable!
+                         : 
+                         : <Suppress this message by specifying "!H" in the booking option>
+                         : [1m================================================================[0m
+                         : 
+                         : Filling reference histograms
+                         : Building PDF out of reference histograms
+                         : Elapsed time for training with 3100 events: 0.0154 sec         
+Likelihood               : [dataset] : Evaluation of Likelihood on training sample (3100 events)
+0%, time left: unknown
+7%, time left: 0 sec
+13%, time left: 0 sec
+19%, time left: 0 sec
+25%, time left: 0 sec
+32%, time left: 0 sec
+38%, time left: 0 sec
+44%, time left: 0 sec
+50%, time left: 0 sec
+57%, time left: 0 sec
+63%, time left: 0 sec
+69%, time left: 0 sec
+75%, time left: 0 sec
+82%, time left: 0 sec
+88%, time left: 0 sec
+94%, time left: 0 sec
+                         : Elapsed time for evaluation of 3100 events: 0.00352 sec       
+                         : Creating xml weight file: [0;36mdataset/weights/TMVAClassification_Likelihood.weights.xml[0m
+                         : Creating standalone class: [0;36mdataset/weights/TMVAClassification_Likelihood.class.C[0m
+                         : root://eoshome-m.cern.ch//eos/user/m/mblancco/tau_analysis/TauTau_Channel/Output_TMVA_tautau_2018.root:/dataset/Method_Likelihood/Likelihood
+Factory                  : Training finished
+                         : 
+Factory                  : Train method: PDERS for Classification
+                         : 
+                         : Elapsed time for training with 3100 events: 0.00481 sec         
+PDERS                    : [dataset] : Evaluation of PDERS on training sample (3100 events)
+0%, time left: unknown
+<WARNING>                : warning in event Variables [7]:   0.748947    82.8336    201.145   0.903784    132.497   -521.937    0.89144, targets [0]:, spectators [0]:, weight: 0.400342, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 827.941  400  600]
+<WARNING>                : warning in event Variables [7]:   0.759638      117.6    315.187  -0.353184    66.7267   -918.122 -0.0339025, targets [0]:, spectators [0]:, weight: -0.397634, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 715.886  400  600]
+7%, time left: 1 sec
+<WARNING>                : warning in event Variables [7]:    0.70842    127.075     321.02  -0.951834    90.1342   -886.996  -0.385606, targets [0]:, spectators [0]:, weight: 0.397634, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1010.94  400  600]
+<WARNING>                : warning in event Variables [7]:   0.676156    225.595    464.856  -0.876828    62.8801   -233.553  -0.315018, targets [0]:, spectators [0]:, weight: -0.399393, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1180.17  400  600]
+<WARNING>                : warning in event Variables [7]:   0.852388    90.4659    386.621  -0.149294    92.9099   -348.601   0.309128, targets [0]:, spectators [0]:, weight: -0.398378, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 814.774  400  600]
+13%, time left: 0 sec
+<WARNING>                : warning in event Variables [7]:  0.0228474    350.977     93.911   0.473654    85.2189    -721.75   0.913554, targets [0]:, spectators [0]:, weight: 2.44256, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3096.19  400  600]
+<WARNING>                : warning in event Variables [7]:   0.628143    168.083    266.933   -1.39866    153.801   -302.505   -1.04981, targets [0]:, spectators [0]:, weight: -0.398026, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1276.85  400  600]
+<WARNING>                : warning in event Variables [7]: 0.00901464    260.075    74.8946   -1.10147    66.0277   -1222.05   -1.11087, targets [0]:, spectators [0]:, weight: 2.4469, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3086.64  400  600]
+<WARNING>                : warning in event Variables [7]:   0.751318     178.57    392.773  -0.549803    17.1822   -535.636   -0.45359, targets [0]:, spectators [0]:, weight: 0.439828, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 708.655  400  600]
+<WARNING>                : warning in event Variables [7]:  0.0834631    283.463    374.535   0.403041    49.1865   -897.146   0.652594, targets [0]:, spectators [0]:, weight: 0.397634, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3090.75  400  600]
+19%, time left: 0 sec
+<WARNING>                : warning in event Variables [7]:   0.761076    99.8876    281.757 0.000765603    137.383     -666.6  0.0913154, targets [0]:, spectators [0]:, weight: 0.439828, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1343.05  400  600]
+<WARNING>                : warning in event Variables [7]:  0.0220157    210.987    73.7391    -0.2471    17.8095   -780.861  -0.650186, targets [0]:, spectators [0]:, weight: -2.46105, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3081.24  400  600]
+25%, time left: 0 sec
+<WARNING>                : warning in event Variables [7]: 0.00128225    237.629    71.0158    0.50104    26.6106   -1314.65   0.715694, targets [0]:, spectators [0]:, weight: 2.45222, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3081.24  400  600]
+<WARNING>                : warning in event Variables [7]:   0.998657    8.62778     359.86  -0.337489    45.8362   -500.654  -0.711913, targets [0]:, spectators [0]:, weight: 4.10524e-13, class: 0: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 607.682  400  600]
+<WARNING>                : warning in event Variables [7]:   0.471675    251.526    211.429  -0.181244    84.4499   -1698.93 -0.0992018, targets [0]:, spectators [0]:, weight: 2.44878, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 729.38  400  600]
+32%, time left: 0 sec
+<WARNING>                : warning in event Variables [7]:   0.724046     171.83    401.722   0.484907    54.3192   -352.309   0.662726, targets [0]:, spectators [0]:, weight: -2.44256, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1480.62  400  600]
+<WARNING>                : warning in event Variables [7]:    0.41001    212.913    230.459   0.605927    395.705   -672.977    1.42042, targets [0]:, spectators [0]:, weight: 0.398026, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1013.65  400  600]
+38%, time left: 0 sec
+<WARNING>                : warning in event Variables [7]:  0.0903795    443.697    685.442  -0.398138    140.279   -487.119  -0.132461, targets [0]:, spectators [0]:, weight: 4.46663, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3098.71  400  600]
+<WARNING>                : warning in event Variables [7]:    0.18955    271.688    127.783   0.952877    288.002   -545.698    1.48146, targets [0]:, spectators [0]:, weight: -0.398868, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3038.81  400  600]
+<WARNING>                : warning in event Variables [7]:   0.638456    141.671    226.498  -0.247202    217.006   -724.215  -0.437435, targets [0]:, spectators [0]:, weight: 0.397835, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1488.16  400  600]
+44%, time left: 0 sec
+<WARNING>                : warning in event Variables [7]:   0.631491    124.131    192.187   -1.14967    55.3188   -665.888   -0.57174, targets [0]:, spectators [0]:, weight: 4.46663, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1581.34  400  600]
+<WARNING>                : warning in event Variables [7]:   0.740405    129.772    294.639   0.682521    33.1476   -453.559    1.00304, targets [0]:, spectators [0]:, weight: 0.397634, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1042.76  400  600]
+<WARNING>                : warning in event Variables [7]:  0.0306187    228.265     111.57   0.503229    18.0031   -647.878   0.682878, targets [0]:, spectators [0]:, weight: 2.45309, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3090.79  400  600]
+50%, time left: 0 sec
+<WARNING>                : warning in event Variables [7]:   0.790199    87.6813    313.712   0.418802    77.4317     -743.7   0.691094, targets [0]:, spectators [0]:, weight: -0.399464, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 829.381  400  600]
+<WARNING>                : warning in event Variables [7]:   0.763524    115.491    268.132  -0.795089     44.277   -583.748  -0.442012, targets [0]:, spectators [0]:, weight: 0.405002, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 910.078  400  600]
+<WARNING>                : warning in event Variables [7]:   0.339681    274.434    167.532   0.659564    83.1379    -763.75   0.488088, targets [0]:, spectators [0]:, weight: 0.397634, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3001.39  400  600]
+57%, time left: 0 sec
+<WARNING>                : warning in event Variables [7]:   0.817923    58.2754    220.197 -0.0726871     18.839   -505.151  -0.207647, targets [0]:, spectators [0]:, weight: 0.401119, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 613.56  400  600]
+<WARNING>                : warning in event Variables [7]:   0.863297    56.3689    405.162   0.264845    91.3335   -267.131   0.486458, targets [0]:, spectators [0]:, weight: 4.46663, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 752.037  400  600]
+<WARNING>                : warning in event Variables [7]:   0.194708    217.552    187.693   0.452298    398.451   -910.836   0.217724, targets [0]:, spectators [0]:, weight: -0.399306, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3060.19  400  600]
+<WARNING>                : warning in event Variables [7]:   0.134676     237.67    71.3326  -0.128641    57.1249   -1295.44    0.40596, targets [0]:, spectators [0]:, weight: -2.45395, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3072.56  400  600]
+63%, time left: 0 sec
+<WARNING>                : warning in event Variables [7]:   0.752755    188.395    320.649  -0.773687    125.311   -341.906  -0.351819, targets [0]:, spectators [0]:, weight: 0.440295, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 735.659  400  600]
+69%, time left: 0 sec
+<WARNING>                : warning in event Variables [7]:   0.830978    61.7298    360.243  -0.302052    88.3302   -340.667  -0.499788, targets [0]:, spectators [0]:, weight: 0.440069, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 795.315  400  600]
+<WARNING>                : warning in event Variables [7]:   0.712117    109.081    303.379   0.590024    64.8523   -360.986    1.20294, targets [0]:, spectators [0]:, weight: 2.45114, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 907.416  400  600]
+75%, time left: 0 sec
+<WARNING>                : warning in event Variables [7]:   0.336728    298.681     228.66 -0.0601572    20.6089   -683.061  -0.154118, targets [0]:, spectators [0]:, weight: 0.397634, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 2978.34  400  600]
+<WARNING>                : warning in event Variables [7]:   0.151539     220.05    74.6568  -0.727784    49.7305   -1451.38  -0.548903, targets [0]:, spectators [0]:, weight: 2.45192, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3072.34  400  600]
+82%, time left: 0 sec
+<WARNING>                : warning in event Variables [7]:   0.029181    252.825    74.6797   0.188918    48.4562   -591.009   0.550767, targets [0]:, spectators [0]:, weight: 2.44906, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3081.65  400  600]
+88%, time left: 0 sec
+<WARNING>                : warning in event Variables [7]:   0.716586    221.165    393.432  0.0552215    122.673   -773.406  0.0992377, targets [0]:, spectators [0]:, weight: 2.44256, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 928.916  400  600]
+94%, time left: 0 sec
+<WARNING>                : warning in event Variables [7]:   0.842888    107.524    517.231  -0.173878    99.9417   -241.051 -0.0225985, targets [0]:, spectators [0]:, weight: -0.397634, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 808.177  400  600]
+<WARNING>                : warning in event Variables [7]:   0.814134    113.454    389.285   0.315931    90.9974   -344.536   0.407845, targets [0]:, spectators [0]:, weight: -0.439828, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1031.22  400  600]
+<WARNING>                : warning in event Variables [7]: 0.00707183    218.641    66.5463   0.360628     184.99   -805.091   0.137968, targets [0]:, spectators [0]:, weight: 2.45701, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3086.7  400  600]
+<WARNING>                : warning in event Variables [7]:   0.606992    217.594    257.818  -0.887016    278.865   -600.245   -1.08845, targets [0]:, spectators [0]:, weight: -0.399336, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 874.007  400  600]
+                         : Elapsed time for evaluation of 3100 events: 0.998 sec       
+                         : Creating xml weight file: [0;36mdataset/weights/TMVAClassification_PDERS.weights.xml[0m
+                         : Creating standalone class: [0;36mdataset/weights/TMVAClassification_PDERS.class.C[0m
+Factory                  : Training finished
+                         : 
+Factory                  : Train method: Fisher for Classification
+                         : 
+                         : 
+                         : [1m================================================================[0m
+                         : [1mH e l p   f o r   M V A   m e t h o d   [ Fisher ] :[0m
+                         : 
+                         : [1m--- Short description:[0m
+                         : 
+                         : Fisher discriminants select events by distinguishing the mean 
+                         : values of the signal and background distributions in a trans- 
+                         : formed variable space where linear correlations are removed.
+                         : 
+                         :    (More precisely: the "linear discriminator" determines
+                         :     an axis in the (correlated) hyperspace of the input 
+                         :     variables such that, when projecting the output classes 
+                         :     (signal and background) upon this axis, they are pushed 
+                         :     as far as possible away from each other, while events
+                         :     of a same class are confined in a close vicinity. The  
+                         :     linearity property of this classifier is reflected in the 
+                         :     metric with which "far apart" and "close vicinity" are 
+                         :     determined: the covariance matrix of the discriminating
+                         :     variable space.)
+                         : 
+                         : [1m--- Performance optimisation:[0m
+                         : 
+                         : Optimal performance for Fisher discriminants is obtained for 
+                         : linearly correlated Gaussian-distributed variables. Any deviation
+                         : from this ideal reduces the achievable separation power. In 
+                         : particular, no discrimination at all is achieved for a variable
+                         : that has the same sample mean for signal and background, even if 
+                         : the shapes of the distributions are very different. Thus, Fisher 
+                         : discriminants often benefit from suitable transformations of the 
+                         : input variables. For example, if a variable x in [-1,1] has a 
+                         : a parabolic signal distributions, and a uniform background
+                         : distributions, their mean value is zero in both cases, leading 
+                         : to no separation. The simple transformation x -> |x| renders this 
+                         : variable powerful for the use in a Fisher discriminant.
+                         : 
+                         : [1m--- Performance tuning via configuration options:[0m
+                         : 
+                         : <None>
+                         : 
+                         : <Suppress this message by specifying "!H" in the booking option>
+                         : [1m================================================================[0m
+                         : 
+Fisher                   : Results for Fisher coefficients:
+                         : -------------------------
+                         :   Variable:  Coefficient:
+                         : -------------------------
+                         :  sist_acop:       +0.074
+                         :    sist_pt:       -0.002
+                         :  sist_mass:       +0.001
+                         :   sist_rap:       +0.270
+                         :     met_pt:       +0.002
+                         : mass_match:       +0.000
+                         :  rap_match:       -0.272
+                         :   (offset):       -0.202
+                         : -------------------------
+                         : Elapsed time for training with 3100 events: 0.00258 sec         
+Fisher                   : [dataset] : Evaluation of Fisher on training sample (3100 events)
+0%, time left: unknown
+7%, time left: 0 sec
+13%, time left: 0 sec
+19%, time left: 0 sec
+25%, time left: 0 sec
+32%, time left: 0 sec
+38%, time left: 0 sec
+44%, time left: 0 sec
+50%, time left: 0 sec
+57%, time left: 0 sec
+63%, time left: 0 sec
+69%, time left: 0 sec
+75%, time left: 0 sec
+82%, time left: 0 sec
+88%, time left: 0 sec
+94%, time left: 0 sec
+                         : Elapsed time for evaluation of 3100 events: 0.000596 sec       
+                         : <CreateMVAPdfs> Separation from histogram (PDF): 0.421 (0.000)
+                         : Dataset[dataset] : Evaluation of Fisher on training sample
+0%, time left: unknown
+7%, time left: 0 sec
+13%, time left: 0 sec
+19%, time left: 0 sec
+25%, time left: 0 sec
+32%, time left: 0 sec
+38%, time left: 0 sec
+44%, time left: 0 sec
+50%, time left: 0 sec
+57%, time left: 0 sec
+63%, time left: 0 sec
+69%, time left: 0 sec
+75%, time left: 0 sec
+82%, time left: 0 sec
+88%, time left: 0 sec
+94%, time left: 0 sec
+                         : Creating xml weight file: [0;36mdataset/weights/TMVAClassification_Fisher.weights.xml[0m
+                         : Creating standalone class: [0;36mdataset/weights/TMVAClassification_Fisher.class.C[0m
+Factory                  : Training finished
+                         : 
+Factory                  : Train method: MLP for Classification
+                         : 
+                         : 
+                         : [1m================================================================[0m
+                         : [1mH e l p   f o r   M V A   m e t h o d   [ MLP ] :[0m
+                         : 
+                         : [1m--- Short description:[0m
+                         : 
+                         : The MLP artificial neural network (ANN) is a traditional feed-
+                         : forward multilayer perceptron implementation. The MLP has a user-
+                         : defined hidden layer architecture, while the number of input (output)
+                         : nodes is determined by the input variables (output classes, i.e., 
+                         : signal and one background). 
+                         : 
+                         : [1m--- Performance optimisation:[0m
+                         : 
+                         : Neural networks are stable and performing for a large variety of 
+                         : linear and non-linear classification problems. However, in contrast
+                         : to (e.g.) boosted decision trees, the user is advised to reduce the 
+                         : number of input variables that have only little discrimination power. 
+                         : 
+                         : In the tests we have carried out so far, the MLP and ROOT networks
+                         : (TMlpANN, interfaced via TMVA) performed equally well, with however
+                         : a clear speed advantage for the MLP. The Clermont-Ferrand neural 
+                         : net (CFMlpANN) exhibited worse classification performance in these
+                         : tests, which is partly due to the slow convergence of its training
+                         : (at least 10k training cycles are required to achieve approximately
+                         : competitive results).
+                         : 
+                         : [1mOvertraining: [0monly the TMlpANN performs an explicit separation of the
+                         : full training sample into independent training and validation samples.
+                         : We have found that in most high-energy physics applications the 
+                         : available degrees of freedom (training events) are sufficient to 
+                         : constrain the weights of the relatively simple architectures required
+                         : to achieve good performance. Hence no overtraining should occur, and 
+                         : the use of validation samples would only reduce the available training
+                         : information. However, if the performance on the training sample is 
+                         : found to be significantly better than the one found with the inde-
+                         : pendent test sample, caution is needed. The results for these samples 
+                         : are printed to standard output at the end of each training job.
+                         : 
+                         : [1m--- Performance tuning via configuration options:[0m
+                         : 
+                         : The hidden layer architecture for all ANNs is defined by the option
+                         : "HiddenLayers=N+1,N,...", where here the first hidden layer has N+1
+                         : neurons and the second N neurons (and so on), and where N is the number  
+                         : of input variables. Excessive numbers of hidden layers should be avoided,
+                         : in favour of more neurons in the first hidden layer.
+                         : 
+                         : The number of cycles should be above 500. As said, if the number of
+                         : adjustable weights is small compared to the training sample size,
+                         : using a large number of training samples should not lead to overtraining.
+                         : 
+                         : <Suppress this message by specifying "!H" in the booking option>
+                         : [1m================================================================[0m
+                         : 
+TFHandler_MLP            :   Variable          Mean          RMS   [        Min          Max ]
+                         : ---------------------------------------------------------------------
+                         :  sist_acop:     0.92457     0.31223   [     -1.0000      1.0000 ]
+                         :    sist_pt:    -0.76735     0.22309   [     -1.0000      1.0000 ]
+                         :  sist_mass:    -0.46389     0.27632   [     -1.0000      1.0000 ]
+                         :   sist_rap:   -0.017349     0.25519   [     -1.0000      1.0000 ]
+                         :     met_pt:    -0.76343     0.21536   [     -1.0000      1.0000 ]
+                         : mass_match:    0.024469     0.24187   [     -1.0000      1.0000 ]
+                         :  rap_match:    0.026007     0.21212   [     -1.0000      1.0000 ]
+                         : ---------------------------------------------------------------------
+                         : Training Network
+                         : 
+0%, time left: unknown
+6%, time left: 7 sec
+12%, time left: 7 sec
+19%, time left: 6 sec
+25%, time left: 6 sec
+31%, time left: 5 sec
+37%, time left: 5 sec
+44%, time left: 4 sec
+50%, time left: 4 sec
+56%, time left: 3 sec
+62%, time left: 3 sec
+69%, time left: 2 sec
+75%, time left: 2 sec
+81%, time left: 1 sec
+87%, time left: 1 sec
+94%, time left: 0 sec
+                         : Elapsed time for training with 3100 events: 8.92 sec         
+MLP                      : [dataset] : Evaluation of MLP on training sample (3100 events)
+0%, time left: unknown
+7%, time left: 0 sec
+13%, time left: 0 sec
+19%, time left: 0 sec
+25%, time left: 0 sec
+32%, time left: 0 sec
+38%, time left: 0 sec
+44%, time left: 0 sec
+50%, time left: 0 sec
+57%, time left: 0 sec
+63%, time left: 0 sec
+69%, time left: 0 sec
+75%, time left: 0 sec
+82%, time left: 0 sec
+88%, time left: 0 sec
+94%, time left: 0 sec
+                         : Elapsed time for evaluation of 3100 events: 0.0044 sec       
+                         : Creating xml weight file: [0;36mdataset/weights/TMVAClassification_MLP.weights.xml[0m
+                         : Creating standalone class: [0;36mdataset/weights/TMVAClassification_MLP.class.C[0m
+                         : Write special histos to file: root://eoshome-m.cern.ch//eos/user/m/mblancco/tau_analysis/TauTau_Channel/Output_TMVA_tautau_2018.root:/dataset/Method_MLP/MLP
+Factory                  : Training finished
+                         : 
+Factory                  : Train method: BDT for Classification
+                         : 
+<WARNING>                : Events with negative event weights are USED during the BDT training. This might cause problems with small node sizes or with the boosting. Please remove negative events from training using the option *IgnoreEventsWithNegWeightsInTraining* in case you observe problems with the boosting
+BDT                      : #events: (reweighted) sig: 1550 bkg: 1550
+                         : #events: (unweighted) sig: 2500 bkg: 600
+                         : Training 850 Decision Trees ... patience please
+0%, time left: unknown
+6%, time left: 0 sec
+12%, time left: 0 sec
+18%, time left: 0 sec
+25%, time left: 0 sec
+31%, time left: 0 sec
+37%, time left: 0 sec
+43%, time left: 0 sec
+50%, time left: 0 sec
+56%, time left: 0 sec
+62%, time left: 0 sec
+68%, time left: 0 sec
+75%, time left: 0 sec
+81%, time left: 0 sec
+87%, time left: 0 sec
+93%, time left: 0 sec
+                         : Elapsed time for training with 3100 events: 0.718 sec         
+BDT                      : [dataset] : Evaluation of BDT on training sample (3100 events)
+0%, time left: unknown
+7%, time left: 0 sec
+13%, time left: 0 sec
+19%, time left: 0 sec
+25%, time left: 0 sec
+32%, time left: 0 sec
+38%, time left: 0 sec
+44%, time left: 0 sec
+50%, time left: 0 sec
+57%, time left: 0 sec
+63%, time left: 0 sec
+69%, time left: 0 sec
+75%, time left: 0 sec
+82%, time left: 0 sec
+88%, time left: 0 sec
+94%, time left: 0 sec
+                         : Elapsed time for evaluation of 3100 events: 0.132 sec       
+                         : Creating xml weight file: [0;36mdataset/weights/TMVAClassification_BDT.weights.xml[0m
+                         : Creating standalone class: [0;36mdataset/weights/TMVAClassification_BDT.class.C[0m
+                         : root://eoshome-m.cern.ch//eos/user/m/mblancco/tau_analysis/TauTau_Channel/Output_TMVA_tautau_2018.root:/dataset/Method_BDT/BDT
+Factory                  : Training finished
+                         : 
+                         : Ranking input variables (method specific)...
+                         : No variable ranking supplied by classifier: Cuts
+Likelihood               : Ranking result (top variable is best ranked)
+                         : -----------------------------------------
+                         : Rank : Variable   : Delta Separation
+                         : -----------------------------------------
+                         :    1 : sist_mass  : 7.431e-01
+                         :    2 : met_pt     : 5.836e-01
+                         :    3 : sist_pt    : 5.192e-01
+                         :    4 : mass_match : 4.575e-01
+                         :    5 : sist_acop  : 4.572e-01
+                         :    6 : sist_rap   : 8.085e-02
+                         :    7 : rap_match  : -3.634e-01
+                         : -----------------------------------------
+                         : No variable ranking supplied by classifier: PDERS
+Fisher                   : Ranking result (top variable is best ranked)
+                         : -------------------------------------
+                         : Rank : Variable   : Discr. power
+                         : -------------------------------------
+                         :    1 : sist_mass  : 9.790e-02
+                         :    2 : mass_match : 6.600e-02
+                         :    3 : sist_acop  : 5.405e-02
+                         :    4 : met_pt     : 2.201e-02
+                         :    5 : sist_pt    : 1.335e-03
+                         :    6 : rap_match  : 3.703e-04
+                         :    7 : sist_rap   : 2.165e-04
+                         : -------------------------------------
+MLP                      : Ranking result (top variable is best ranked)
+                         : -----------------------------------
+                         : Rank : Variable   : Importance
+                         : -----------------------------------
+                         :    1 : sist_acop  : 1.998e+02
+                         :    2 : sist_mass  : 1.209e+01
+                         :    3 : met_pt     : 8.721e+00
+                         :    4 : sist_rap   : 7.644e+00
+                         :    5 : sist_pt    : 3.871e+00
+                         :    6 : rap_match  : 2.446e+00
+                         :    7 : mass_match : 2.022e+00
+                         : -----------------------------------
+BDT                      : Ranking result (top variable is best ranked)
+                         : --------------------------------------------
+                         : Rank : Variable   : Variable Importance
+                         : --------------------------------------------
+                         :    1 : sist_acop  : 2.001e-01
+                         :    2 : sist_mass  : 1.418e-01
+                         :    3 : sist_rap   : 1.414e-01
+                         :    4 : rap_match  : 1.399e-01
+                         :    5 : mass_match : 1.376e-01
+                         :    6 : met_pt     : 1.254e-01
+                         :    7 : sist_pt    : 1.139e-01
+                         : --------------------------------------------
+Factory                  : === Destroy and recreate all methods via weight files for testing ===
+                         : 
+                         : Reading weight file: [0;36mdataset/weights/TMVAClassification_Cuts.weights.xml[0m
+                         : Read cuts optimised using sample of MC events
+                         : Reading 100 signal efficiency bins for 7 variables
+                         : Reading weight file: [0;36mdataset/weights/TMVAClassification_Likelihood.weights.xml[0m
+                         : Reading weight file: [0;36mdataset/weights/TMVAClassification_PDERS.weights.xml[0m
+                         : signal and background scales: 0.0004 0.00166667
+                         : Reading weight file: [0;36mdataset/weights/TMVAClassification_Fisher.weights.xml[0m
+                         : Reading weight file: [0;36mdataset/weights/TMVAClassification_MLP.weights.xml[0m
+MLP                      : Building Network. 
+                         : Initializing weights
+                         : Reading weight file: [0;36mdataset/weights/TMVAClassification_BDT.weights.xml[0m
+Factory                  : [1mTest all methods[0m
+Factory                  : Test method: Cuts for Classification performance
+                         : 
+Cuts                     : [dataset] : Evaluation of Cuts on testing sample (18898 events)
+0%, time left: unknown
+6%, time left: 0 sec
+12%, time left: 0 sec
+18%, time left: 0 sec
+25%, time left: 0 sec
+31%, time left: 0 sec
+37%, time left: 0 sec
+43%, time left: 0 sec
+50%, time left: 0 sec
+56%, time left: 0 sec
+62%, time left: 0 sec
+69%, time left: 0 sec
+75%, time left: 0 sec
+81%, time left: 0 sec
+87%, time left: 0 sec
+94%, time left: 0 sec
+                         : Elapsed time for evaluation of 18898 events: 0.00113 sec       
+Factory                  : Test method: Likelihood for Classification performance
+                         : 
+Likelihood               : [dataset] : Evaluation of Likelihood on testing sample (18898 events)
+0%, time left: unknown
+6%, time left: 0 sec
+12%, time left: 0 sec
+18%, time left: 0 sec
+25%, time left: 0 sec
+31%, time left: 0 sec
+37%, time left: 0 sec
+43%, time left: 0 sec
+50%, time left: 0 sec
+56%, time left: 0 sec
+62%, time left: 0 sec
+69%, time left: 0 sec
+75%, time left: 0 sec
+81%, time left: 0 sec
+87%, time left: 0 sec
+94%, time left: 0 sec
+                         : Elapsed time for evaluation of 18898 events: 0.0196 sec       
+Factory                  : Test method: PDERS for Classification performance
+                         : 
+PDERS                    : [dataset] : Evaluation of PDERS on testing sample (18898 events)
+0%, time left: unknown
+<WARNING>                : warning in event Variables [7]:  0.0119677    215.091    74.0818 -0.0675366    34.9833   -781.851   0.620976, targets [0]:, spectators [0]:, weight: 57.2475, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3081.24  400  600]
+<WARNING>                : warning in event Variables [7]:   0.759094    109.361    240.825   0.142031    89.5617   -278.771   0.150621, targets [0]:, spectators [0]:, weight: -9.30079, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 647.686  400  600]
+6%, time left: 3 sec
+12%, time left: 3 sec
+18%, time left: 2 sec
+<WARNING>                : warning in event Variables [7]:   0.683164    239.761    542.874  -0.369642    58.3926   -195.258  0.0838078, targets [0]:, spectators [0]:, weight: 9.25841, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1036.38  400  600]
+<WARNING>                : warning in event Variables [7]:   0.823285    71.9556    315.887  -0.560829    88.9403   -304.297  -0.586254, targets [0]:, spectators [0]:, weight: -9.30163, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 755.64  400  600]
+<WARNING>                : warning in event Variables [7]:   0.998613    84.7425    493.306 -0.0514581    73.2367   -205.125 -0.0700281, targets [0]:, spectators [0]:, weight: 2.53115e-09, class: 0: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1753.28  400  600]
+<WARNING>                : warning in event Variables [7]:  0.0248874     224.51    68.6809   0.744002     69.175   -893.317   0.357197, targets [0]:, spectators [0]:, weight: 57.1484, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3086.64  400  600]
+25%, time left: 2 sec
+<WARNING>                : warning in event Variables [7]:    0.78419    115.395    344.441   0.220444     109.71   -518.125   0.966575, targets [0]:, spectators [0]:, weight: 56.8719, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 698.11  400  600]
+31%, time left: 2 sec
+<WARNING>                : warning in event Variables [7]:   0.753985    111.704     247.49 -0.0882536     62.762   -325.623  0.0895771, targets [0]:, spectators [0]:, weight: -10.2885, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 694.366  400  600]
+<WARNING>                : warning in event Variables [7]:   0.787609    79.8514    235.696 -0.0180013    45.3526   -803.026  -0.232623, targets [0]:, spectators [0]:, weight: 9.26897, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 634.331  400  600]
+<WARNING>                : warning in event Variables [7]:   0.476243    311.119    479.277  -0.407316    385.017   -103.645 -0.0812538, targets [0]:, spectators [0]:, weight: 104, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 798.603  400  600]
+37%, time left: 2 sec
+<WARNING>                : warning in event Variables [7]:   0.822177    90.6382      299.6 -0.0937738    45.9354   -542.386   0.225982, targets [0]:, spectators [0]:, weight: -56.8719, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 953.327  400  600]
+43%, time left: 1 sec
+<WARNING>                : warning in event Variables [7]:   0.185422    249.291      74.79  -0.555398    41.5699    -704.37  -0.344325, targets [0]:, spectators [0]:, weight: -56.9474, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3020.37  400  600]
+<WARNING>                : warning in event Variables [7]:   0.207337    202.298    190.565    -1.2578    81.8069   -804.101   -1.46891, targets [0]:, spectators [0]:, weight: 57.2602, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3039.04  400  600]
+50%, time left: 1 sec
+56%, time left: 1 sec
+<WARNING>                : warning in event Variables [7]:   0.847914    64.6979    254.455 -0.0278591    42.8451   -477.629 0.00200964, targets [0]:, spectators [0]:, weight: -56.9045, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 752.93  400  600]
+<WARNING>                : warning in event Variables [7]:    0.11517    283.946     72.668  -0.302747    56.3457   -903.306  -0.188062, targets [0]:, spectators [0]:, weight: 57.0185, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3072.56  400  600]
+62%, time left: 1 sec
+<WARNING>                : warning in event Variables [7]:   0.675393    121.896    220.323   0.944186    115.261   -899.121   0.950831, targets [0]:, spectators [0]:, weight: 9.26827, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1138.04  400  600]
+<WARNING>                : warning in event Variables [7]:   0.997631    53.3948    507.738   0.172252    67.9906   -193.269   0.117312, targets [0]:, spectators [0]:, weight: 2.33815e-14, class: 0: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1729.16  400  600]
+69%, time left: 1 sec
+<WARNING>                : warning in event Variables [7]:   0.724357    96.6444    243.311   -0.21873    161.644   -727.211  -0.144809, targets [0]:, spectators [0]:, weight: 9.30184, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1350.23  400  600]
+<WARNING>                : warning in event Variables [7]:   0.999155    4.70182    450.093  0.0702229    45.4198   -378.835   0.582582, targets [0]:, spectators [0]:, weight: 8.64262e-24, class: 0: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 603.149  400  600]
+<WARNING>                : warning in event Variables [7]:   0.811234    69.2573    309.055   0.189203    85.9338   -382.918    0.38503, targets [0]:, spectators [0]:, weight: 9.29384, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1012.88  400  600]
+<WARNING>                : warning in event Variables [7]:  0.0115791    256.506    73.6809   -1.42606    48.4052   -1239.82    -1.3273, targets [0]:, spectators [0]:, weight: 57.0201, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3081.65  400  600]
+75%, time left: 0 sec
+<WARNING>                : warning in event Variables [7]:   0.801364    96.1862    258.176  -0.497415    79.6537    -531.79  -0.660536, targets [0]:, spectators [0]:, weight: 56.9852, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 719.917  400  600]
+81%, time left: 0 sec
+<WARNING>                : warning in event Variables [7]:   0.998788    98.1455    545.807   0.469098    79.5283    -346.57   0.411291, targets [0]:, spectators [0]:, weight: 3.3624e-09, class: 0: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 613.633  400  600]
+87%, time left: 0 sec
+<WARNING>                : warning in event Variables [7]:   0.118725    211.474    54.7889  -0.561191      84.78   -911.964  -0.130927, targets [0]:, spectators [0]:, weight: 57.2609, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3063.9  400  600]
+94%, time left: 0 sec
+<WARNING>                : warning in event Variables [7]:   0.791728    70.6493    284.585   0.673214     12.355   -474.863   0.852862, targets [0]:, spectators [0]:, weight: -9.31027, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 666.954  400  600]
+                         : Elapsed time for evaluation of 18898 events: 3.58 sec       
+Factory                  : Test method: Fisher for Classification performance
+                         : 
+Fisher                   : [dataset] : Evaluation of Fisher on testing sample (18898 events)
+0%, time left: unknown
+6%, time left: 0 sec
+12%, time left: 0 sec
+18%, time left: 0 sec
+25%, time left: 0 sec
+31%, time left: 0 sec
+37%, time left: 0 sec
+43%, time left: 0 sec
+50%, time left: 0 sec
+56%, time left: 0 sec
+62%, time left: 0 sec
+69%, time left: 0 sec
+75%, time left: 0 sec
+81%, time left: 0 sec
+87%, time left: 0 sec
+94%, time left: 0 sec
+                         : Elapsed time for evaluation of 18898 events: 0.00488 sec       
+                         : Dataset[dataset] : Evaluation of Fisher on testing sample
+0%, time left: unknown
+6%, time left: 0 sec
+12%, time left: 0 sec
+18%, time left: 0 sec
+25%, time left: 0 sec
+31%, time left: 0 sec
+37%, time left: 0 sec
+43%, time left: 0 sec
+50%, time left: 0 sec
+56%, time left: 0 sec
+62%, time left: 0 sec
+69%, time left: 0 sec
+75%, time left: 0 sec
+81%, time left: 0 sec
+87%, time left: 0 sec
+94%, time left: 0 sec
+Factory                  : Test method: MLP for Classification performance
+                         : 
+MLP                      : [dataset] : Evaluation of MLP on testing sample (18898 events)
+0%, time left: unknown
+6%, time left: 0 sec
+12%, time left: 0 sec
+18%, time left: 0 sec
+25%, time left: 0 sec
+31%, time left: 0 sec
+37%, time left: 0 sec
+43%, time left: 0 sec
+50%, time left: 0 sec
+56%, time left: 0 sec
+62%, time left: 0 sec
+69%, time left: 0 sec
+75%, time left: 0 sec
+81%, time left: 0 sec
+87%, time left: 0 sec
+94%, time left: 0 sec
+                         : Elapsed time for evaluation of 18898 events: 0.0222 sec       
+Factory                  : Test method: BDT for Classification performance
+                         : 
+BDT                      : [dataset] : Evaluation of BDT on testing sample (18898 events)
+0%, time left: unknown
+6%, time left: 0 sec
+12%, time left: 0 sec
+18%, time left: 0 sec
+25%, time left: 0 sec
+31%, time left: 0 sec
+37%, time left: 0 sec
+43%, time left: 0 sec
+50%, time left: 0 sec
+56%, time left: 0 sec
+62%, time left: 0 sec
+69%, time left: 0 sec
+75%, time left: 0 sec
+81%, time left: 0 sec
+87%, time left: 0 sec
+94%, time left: 0 sec
+                         : Elapsed time for evaluation of 18898 events: 0.627 sec       
+Factory                  : [1mEvaluate all methods[0m
+Factory                  : Evaluate classifier: Cuts
+                         : 
+<WARNING>                : You have asked for histogram MVA_EFF_BvsS which does not seem to exist in *Results* .. better don't use it 
+<WARNING>                : Negative background efficiency found and set to 0. This is probably due to many events with negative weights in a certain cut-region.
+<WARNING>                : You have asked for histogram EFF_BVSS_TR which does not seem to exist in *Results* .. better don't use it 
+<WARNING>                :  unable to fill 2 efficiency bins 
+TFHandler_Cuts           :   Variable          Mean          RMS   [        Min          Max ]
+                         : ---------------------------------------------------------------------
+                         :  sist_acop:     0.83113     0.28798   [   0.0059061      1.0000 ]
+                         :    sist_pt:      97.556      89.846   [    0.048479      1105.0 ]
+                         :  sist_mass:      360.21      170.09   [      54.789      2350.1 ]
+                         :   sist_rap:    0.032852     0.87133   [     -1.7228      1.8769 ]
+                         :     met_pt:      70.689      63.043   [     0.51013      1111.0 ]
+                         : mass_match:     -677.69      376.35   [     -1803.0      1520.5 ]
+                         :  rap_match:     0.18635     0.93704   [     -2.0320      2.3277 ]
+                         : ---------------------------------------------------------------------
+Factory                  : Evaluate classifier: Likelihood
+                         : 
+Likelihood               : [dataset] : Loop over test events and fill histograms with classifier response...
+                         : 
+TFHandler_Likelihood     :   Variable          Mean          RMS   [        Min          Max ]
+                         : ---------------------------------------------------------------------
+                         :  sist_acop:     0.83113     0.28798   [   0.0059061      1.0000 ]
+                         :    sist_pt:      97.556      89.846   [    0.048479      1105.0 ]
+                         :  sist_mass:      360.21      170.09   [      54.789      2350.1 ]
+                         :   sist_rap:    0.032852     0.87133   [     -1.7228      1.8769 ]
+                         :     met_pt:      70.689      63.043   [     0.51013      1111.0 ]
+                         : mass_match:     -677.69      376.35   [     -1803.0      1520.5 ]
+                         :  rap_match:     0.18635     0.93704   [     -2.0320      2.3277 ]
+                         : ---------------------------------------------------------------------
+Factory                  : Evaluate classifier: PDERS
+                         : 
+PDERS                    : [dataset] : Loop over test events and fill histograms with classifier response...
+                         : 
+<WARNING>                : warning in event Variables [7]:   0.748947    82.8336    201.145   0.903784    132.497   -521.937    0.89144, targets [0]:, spectators [0]:, weight: 0.400342, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 827.941  400  600]
+<WARNING>                : warning in event Variables [7]:   0.759638      117.6    315.187  -0.353184    66.7267   -918.122 -0.0339025, targets [0]:, spectators [0]:, weight: -0.397634, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 715.886  400  600]
+<WARNING>                : warning in event Variables [7]:    0.70842    127.075     321.02  -0.951834    90.1342   -886.996  -0.385606, targets [0]:, spectators [0]:, weight: 0.397634, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1010.94  400  600]
+<WARNING>                : warning in event Variables [7]:   0.676156    225.595    464.856  -0.876828    62.8801   -233.553  -0.315018, targets [0]:, spectators [0]:, weight: -0.399393, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1180.17  400  600]
+<WARNING>                : warning in event Variables [7]:   0.852388    90.4659    386.621  -0.149294    92.9099   -348.601   0.309128, targets [0]:, spectators [0]:, weight: -0.398378, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 814.774  400  600]
+<WARNING>                : warning in event Variables [7]:  0.0228474    350.977     93.911   0.473654    85.2189    -721.75   0.913554, targets [0]:, spectators [0]:, weight: 2.44256, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3096.19  400  600]
+<WARNING>                : warning in event Variables [7]:   0.628143    168.083    266.933   -1.39866    153.801   -302.505   -1.04981, targets [0]:, spectators [0]:, weight: -0.398026, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1276.85  400  600]
+<WARNING>                : warning in event Variables [7]: 0.00901464    260.075    74.8946   -1.10147    66.0277   -1222.05   -1.11087, targets [0]:, spectators [0]:, weight: 2.4469, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3086.64  400  600]
+<WARNING>                : warning in event Variables [7]:   0.751318     178.57    392.773  -0.549803    17.1822   -535.636   -0.45359, targets [0]:, spectators [0]:, weight: 0.439828, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 708.655  400  600]
+<WARNING>                : warning in event Variables [7]:  0.0834631    283.463    374.535   0.403041    49.1865   -897.146   0.652594, targets [0]:, spectators [0]:, weight: 0.397634, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3090.75  400  600]
+<WARNING>                : warning in event Variables [7]:   0.761076    99.8876    281.757 0.000765603    137.383     -666.6  0.0913154, targets [0]:, spectators [0]:, weight: 0.439828, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1343.05  400  600]
+<WARNING>                : warning in event Variables [7]:  0.0220157    210.987    73.7391    -0.2471    17.8095   -780.861  -0.650186, targets [0]:, spectators [0]:, weight: -2.46105, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3081.24  400  600]
+<WARNING>                : warning in event Variables [7]: 0.00128225    237.629    71.0158    0.50104    26.6106   -1314.65   0.715694, targets [0]:, spectators [0]:, weight: 2.45222, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3081.24  400  600]
+<WARNING>                : warning in event Variables [7]:   0.998657    8.62778     359.86  -0.337489    45.8362   -500.654  -0.711913, targets [0]:, spectators [0]:, weight: 4.10524e-13, class: 0: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 607.682  400  600]
+<WARNING>                : warning in event Variables [7]:   0.471675    251.526    211.429  -0.181244    84.4499   -1698.93 -0.0992018, targets [0]:, spectators [0]:, weight: 2.44878, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 729.38  400  600]
+<WARNING>                : warning in event Variables [7]:   0.724046     171.83    401.722   0.484907    54.3192   -352.309   0.662726, targets [0]:, spectators [0]:, weight: -2.44256, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1480.62  400  600]
+<WARNING>                : warning in event Variables [7]:    0.41001    212.913    230.459   0.605927    395.705   -672.977    1.42042, targets [0]:, spectators [0]:, weight: 0.398026, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1013.65  400  600]
+<WARNING>                : warning in event Variables [7]:  0.0903795    443.697    685.442  -0.398138    140.279   -487.119  -0.132461, targets [0]:, spectators [0]:, weight: 4.46663, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3098.71  400  600]
+<WARNING>                : warning in event Variables [7]:    0.18955    271.688    127.783   0.952877    288.002   -545.698    1.48146, targets [0]:, spectators [0]:, weight: -0.398868, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3038.81  400  600]
+<WARNING>                : warning in event Variables [7]:   0.638456    141.671    226.498  -0.247202    217.006   -724.215  -0.437435, targets [0]:, spectators [0]:, weight: 0.397835, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1488.16  400  600]
+<WARNING>                : warning in event Variables [7]:   0.631491    124.131    192.187   -1.14967    55.3188   -665.888   -0.57174, targets [0]:, spectators [0]:, weight: 4.46663, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1581.34  400  600]
+<WARNING>                : warning in event Variables [7]:   0.740405    129.772    294.639   0.682521    33.1476   -453.559    1.00304, targets [0]:, spectators [0]:, weight: 0.397634, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1042.76  400  600]
+<WARNING>                : warning in event Variables [7]:  0.0306187    228.265     111.57   0.503229    18.0031   -647.878   0.682878, targets [0]:, spectators [0]:, weight: 2.45309, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3090.79  400  600]
+<WARNING>                : warning in event Variables [7]:   0.790199    87.6813    313.712   0.418802    77.4317     -743.7   0.691094, targets [0]:, spectators [0]:, weight: -0.399464, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 829.381  400  600]
+<WARNING>                : warning in event Variables [7]:   0.763524    115.491    268.132  -0.795089     44.277   -583.748  -0.442012, targets [0]:, spectators [0]:, weight: 0.405002, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 910.078  400  600]
+<WARNING>                : warning in event Variables [7]:   0.339681    274.434    167.532   0.659564    83.1379    -763.75   0.488088, targets [0]:, spectators [0]:, weight: 0.397634, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3001.39  400  600]
+<WARNING>                : warning in event Variables [7]:   0.817923    58.2754    220.197 -0.0726871     18.839   -505.151  -0.207647, targets [0]:, spectators [0]:, weight: 0.401119, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 613.56  400  600]
+<WARNING>                : warning in event Variables [7]:   0.863297    56.3689    405.162   0.264845    91.3335   -267.131   0.486458, targets [0]:, spectators [0]:, weight: 4.46663, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 752.037  400  600]
+<WARNING>                : warning in event Variables [7]:   0.194708    217.552    187.693   0.452298    398.451   -910.836   0.217724, targets [0]:, spectators [0]:, weight: -0.399306, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3060.19  400  600]
+<WARNING>                : warning in event Variables [7]:   0.134676     237.67    71.3326  -0.128641    57.1249   -1295.44    0.40596, targets [0]:, spectators [0]:, weight: -2.45395, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3072.56  400  600]
+<WARNING>                : warning in event Variables [7]:   0.752755    188.395    320.649  -0.773687    125.311   -341.906  -0.351819, targets [0]:, spectators [0]:, weight: 0.440295, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 735.659  400  600]
+<WARNING>                : warning in event Variables [7]:   0.830978    61.7298    360.243  -0.302052    88.3302   -340.667  -0.499788, targets [0]:, spectators [0]:, weight: 0.440069, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 795.315  400  600]
+<WARNING>                : warning in event Variables [7]:   0.712117    109.081    303.379   0.590024    64.8523   -360.986    1.20294, targets [0]:, spectators [0]:, weight: 2.45114, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 907.416  400  600]
+<WARNING>                : warning in event Variables [7]:   0.336728    298.681     228.66 -0.0601572    20.6089   -683.061  -0.154118, targets [0]:, spectators [0]:, weight: 0.397634, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 2978.34  400  600]
+<WARNING>                : warning in event Variables [7]:   0.151539     220.05    74.6568  -0.727784    49.7305   -1451.38  -0.548903, targets [0]:, spectators [0]:, weight: 2.45192, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3072.34  400  600]
+<WARNING>                : warning in event Variables [7]:   0.029181    252.825    74.6797   0.188918    48.4562   -591.009   0.550767, targets [0]:, spectators [0]:, weight: 2.44906, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3081.65  400  600]
+<WARNING>                : warning in event Variables [7]:   0.716586    221.165    393.432  0.0552215    122.673   -773.406  0.0992377, targets [0]:, spectators [0]:, weight: 2.44256, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 928.916  400  600]
+<WARNING>                : warning in event Variables [7]:   0.842888    107.524    517.231  -0.173878    99.9417   -241.051 -0.0225985, targets [0]:, spectators [0]:, weight: -0.397634, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 808.177  400  600]
+<WARNING>                : warning in event Variables [7]:   0.814134    113.454    389.285   0.315931    90.9974   -344.536   0.407845, targets [0]:, spectators [0]:, weight: -0.439828, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 1031.22  400  600]
+<WARNING>                : warning in event Variables [7]: 0.00707183    218.641    66.5463   0.360628     184.99   -805.091   0.137968, targets [0]:, spectators [0]:, weight: 2.45701, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 3086.7  400  600]
+<WARNING>                : warning in event Variables [7]:   0.606992    217.594    257.818  -0.887016    278.865   -600.245   -1.08845, targets [0]:, spectators [0]:, weight: -0.399336, class: 1: adaptive volume adjustment reached max. #iterations (150)[ nEvents: 874.007  400  600]
+TFHandler_PDERS          :   Variable          Mean          RMS   [        Min          Max ]
+                         : ---------------------------------------------------------------------
+                         :  sist_acop:     0.83113     0.28798   [   0.0059061      1.0000 ]
+                         :    sist_pt:      97.556      89.846   [    0.048479      1105.0 ]
+                         :  sist_mass:      360.21      170.09   [      54.789      2350.1 ]
+                         :   sist_rap:    0.032852     0.87133   [     -1.7228      1.8769 ]
+                         :     met_pt:      70.689      63.043   [     0.51013      1111.0 ]
+                         : mass_match:     -677.69      376.35   [     -1803.0      1520.5 ]
+                         :  rap_match:     0.18635     0.93704   [     -2.0320      2.3277 ]
+                         : ---------------------------------------------------------------------
+Factory                  : Evaluate classifier: Fisher
+                         : 
+Fisher                   : [dataset] : Loop over test events and fill histograms with classifier response...
+                         : 
+                         : Also filling probability and rarity histograms (on request)...
+TFHandler_Fisher         :   Variable          Mean          RMS   [        Min          Max ]
+                         : ---------------------------------------------------------------------
+                         :  sist_acop:     0.83113     0.28798   [   0.0059061      1.0000 ]
+                         :    sist_pt:      97.556      89.846   [    0.048479      1105.0 ]
+                         :  sist_mass:      360.21      170.09   [      54.789      2350.1 ]
+                         :   sist_rap:    0.032852     0.87133   [     -1.7228      1.8769 ]
+                         :     met_pt:      70.689      63.043   [     0.51013      1111.0 ]
+                         : mass_match:     -677.69      376.35   [     -1803.0      1520.5 ]
+                         :  rap_match:     0.18635     0.93704   [     -2.0320      2.3277 ]
+                         : ---------------------------------------------------------------------
+Factory                  : Evaluate classifier: MLP
+                         : 
+TFHandler_MLP            :   Variable          Mean          RMS   [        Min          Max ]
+                         : ---------------------------------------------------------------------
+                         :  sist_acop:     0.66182     0.57671   [    -0.99074      1.0000 ]
+                         :    sist_pt:    -0.75269     0.22833   [     -1.0005      1.8076 ]
+                         :  sist_mass:    -0.67382     0.18135   [    -0.99945      1.4478 ]
+                         :   sist_rap:    0.023331     0.44131   [    -0.86587     0.95728 ]
+                         :     met_pt:    -0.83423     0.15216   [     -1.0036      1.6766 ]
+                         : mass_match:    -0.18561     0.27007   [    -0.99312      1.3918 ]
+                         :  rap_match:    0.062132     0.39514   [    -0.87331     0.96515 ]
+                         : ---------------------------------------------------------------------
+MLP                      : [dataset] : Loop over test events and fill histograms with classifier response...
+                         : 
+TFHandler_MLP            :   Variable          Mean          RMS   [        Min          Max ]
+                         : ---------------------------------------------------------------------
+                         :  sist_acop:     0.66182     0.57671   [    -0.99074      1.0000 ]
+                         :    sist_pt:    -0.75269     0.22833   [     -1.0005      1.8076 ]
+                         :  sist_mass:    -0.67382     0.18135   [    -0.99945      1.4478 ]
+                         :   sist_rap:    0.023331     0.44131   [    -0.86587     0.95728 ]
+                         :     met_pt:    -0.83423     0.15216   [     -1.0036      1.6766 ]
+                         : mass_match:    -0.18561     0.27007   [    -0.99312      1.3918 ]
+                         :  rap_match:    0.062132     0.39514   [    -0.87331     0.96515 ]
+                         : ---------------------------------------------------------------------
+Factory                  : Evaluate classifier: BDT
+                         : 
+BDT                      : [dataset] : Loop over test events and fill histograms with classifier response...
+                         : 
+TFHandler_BDT            :   Variable          Mean          RMS   [        Min          Max ]
+                         : ---------------------------------------------------------------------
+                         :  sist_acop:     0.83113     0.28798   [   0.0059061      1.0000 ]
+                         :    sist_pt:      97.556      89.846   [    0.048479      1105.0 ]
+                         :  sist_mass:      360.21      170.09   [      54.789      2350.1 ]
+                         :   sist_rap:    0.032852     0.87133   [     -1.7228      1.8769 ]
+                         :     met_pt:      70.689      63.043   [     0.51013      1111.0 ]
+                         : mass_match:     -677.69      376.35   [     -1803.0      1520.5 ]
+                         :  rap_match:     0.18635     0.93704   [     -2.0320      2.3277 ]
+                         : ---------------------------------------------------------------------
+                         : 
+                         : Evaluation results ranked by best signal efficiency and purity (area)
+                         : -------------------------------------------------------------------------------------------------------------------
+                         : DataSet       MVA                       
+                         : Name:         Method:          ROC-integ
+                         : dataset       BDT            : 0.992
+                         : dataset       MLP            : 0.986
+                         : dataset       PDERS          : 0.904
+                         : dataset       Likelihood     : 0.892
+                         : dataset       Cuts           : 0.852
+                         : dataset       Fisher         : 0.833
+                         : -------------------------------------------------------------------------------------------------------------------
+                         : 
+                         : Testing efficiency compared to training efficiency (overtraining check)
+                         : -------------------------------------------------------------------------------------------------------------------
+                         : DataSet              MVA              Signal efficiency: from test sample (from training sample) 
+                         : Name:                Method:          @B=0.01             @B=0.10            @B=0.30   
+                         : -------------------------------------------------------------------------------------------------------------------
+                         : dataset              BDT            : 0.673 (0.953)       0.989 (1.000)      1.000 (1.000)
+                         : dataset              MLP            : 0.663 (0.628)       0.973 (0.983)      1.000 (1.000)
+                         : dataset              PDERS          : 0.075 (0.302)       0.719 (0.776)      0.919 (0.919)
+                         : dataset              Likelihood     : 0.054 (0.045)       0.631 (0.544)      0.918 (0.910)
+                         : dataset              Cuts           : 0.019 (0.258)       0.421 (0.550)      0.784 (0.844)
+                         : dataset              Fisher         : 0.113 (0.061)       0.490 (0.560)      0.811 (0.871)
+                         : -------------------------------------------------------------------------------------------------------------------
+                         : 
+Dataset:dataset          : Created tree 'TestTree' with 18898 events
+                         : 
+Dataset:dataset          : Created tree 'TrainTree' with 3100 events
+                         : 
+Factory                  : [1mThank you for using TMVA![0m
+                         : [1mFor citation information, please visit: http://tmva.sf.net/citeTMVA.html[0m
+==> Wrote root file: root://eoshome-m.cern.ch//eos/user/m/mblancco/tau_analysis/TauTau_Channel/Output_TMVA_tautau_2018.root
+==> TMVAClassification is done!

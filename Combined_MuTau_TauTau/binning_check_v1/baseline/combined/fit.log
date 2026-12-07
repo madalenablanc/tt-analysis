@@ -1,0 +1,9 @@
+ <<< Combine >>> 
+ <<< v10.5.1 >>>
+>>> Random number generator seed is 123456
+>>> Method used is FitDiagnostics
+Maximum failed steps (max=5) reached and minimization failed at r = 13.7513 
+[WARNING]: Unable to determine uncertainties on all fit parameters in s+b fit. Have a look at https://cms-analysis.github.io/HiggsAnalysis-CombinedLimit/part3/nonstandard/#fit-parameter-uncertainties for more information.
+
+ --- FitDiagnostics ---
+Best fit r: 14.5228  -14.5228/+19.3199  (68% CL)

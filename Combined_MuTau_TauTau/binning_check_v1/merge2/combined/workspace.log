@@ -1,0 +1,823 @@
+============================================================
+Analyzing bin errors for: prop_binmutau
+Poisson cut-off: 10
+Processes excluded for sums: sinal
+============================================================
+Bin        Contents        Error           Notes                         
+0          294.303719      14.965219       total sum                     
+0          294.303719      14.965219       excluding marked processes    
+0          387.000000      19.672316       Unweighted events, alpha=0.760475
+  => Total parameter prop_binmutau_bin0[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+1          659.689804      19.152931       total sum                     
+1          659.689804      19.152931       excluding marked processes    
+1          1186.000000     34.438351       Unweighted events, alpha=0.556231
+  => Total parameter prop_binmutau_bin1[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+2          465.408527      12.898014       total sum                     
+2          465.408516      12.898014       excluding marked processes    
+2          1302.000000     36.083237       Unweighted events, alpha=0.357457
+  => Total parameter prop_binmutau_bin2[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+3          124.614752      8.039157        total sum                     
+3          124.614594      8.039157        excluding marked processes    
+3          240.000000      15.491933       Unweighted events, alpha=0.519228
+  => Total parameter prop_binmutau_bin3[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+4          63.056361       6.351044        total sum                     
+4          63.055609       6.351044        excluding marked processes    
+4          99.000000       9.949874        Unweighted events, alpha=0.636933
+  => Total parameter prop_binmutau_bin4[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+5          41.690049       4.342874        total sum                     
+5          41.687338       4.342874        excluding marked processes    
+5          92.000000       9.591663        Unweighted events, alpha=0.453153
+  => Total parameter prop_binmutau_bin5[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+6          20.690851       3.323995        total sum                     
+6          20.678897       3.323995        excluding marked processes    
+6          39.000000       6.244998        Unweighted events, alpha=0.530535
+  => Total parameter prop_binmutau_bin6[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+7          3.771648        0.928162        total sum                     
+7          3.739557        0.928161        excluding marked processes    
+7          16.000000       4.000000        Unweighted events, alpha=0.235728
+  => Total parameter prop_binmutau_bin7[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+8          0.568050        0.138613        total sum                     
+8          0.536789        0.138611        excluding marked processes    
+8          15.000000       3.872983        Unweighted events, alpha=0.037870
+  => Total parameter prop_binmutau_bin8[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+9          0.037046        0.036601        total sum                     
+9          0.036601        0.036601        excluding marked processes    
+9          1.000000        1.000000        Unweighted events, alpha=0.037046
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000445        0.000094                                      
+                         22.000000       4.690416        Unweighted events, alpha=0.000020
+      => Parameter prop_binmutau_bin9_sinal[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    dy                   0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+    ttjets               0.036601        0.036601                                      
+                         1.000000        1.000000        Unweighted events, alpha=0.036601
+      => Product of prop_binmutau_bin9_ttjets[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+============================================================
+Analyzing bin errors for: prop_bintautau
+Poisson cut-off: 10
+Processes excluded for sums: sinal
+============================================================
+Bin        Contents        Error           Notes                         
+0          0.000000        0.000000        total sum                     
+0          0.000000        0.000000        excluding marked processes    
+  => Error is zero, ignore      
+------------------------------------------------------------
+1          0.546845        0.546845        total sum                     
+1          0.546845        0.546845        excluding marked processes    
+1          1.000000        1.000000        Unweighted events, alpha=0.546845
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+    dy                   0.546845        0.546845                                      
+                         1.000000        1.000000        Unweighted events, alpha=0.546845
+      => Product of prop_bintautau_bin1_dy[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+2          1.646153        0.950407        total sum                     
+2          1.646153        0.950407        excluding marked processes    
+2          3.000000        1.732051        Unweighted events, alpha=0.548718
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+    dy                   1.646153        0.950407                                      
+                         3.000000        1.732051        Unweighted events, alpha=0.548718
+      => Product of prop_bintautau_bin2_dy[3.00,0.00,36.46] and const [0.3333] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+3          3.646135        1.354836        total sum                     
+3          3.646135        1.354836        excluding marked processes    
+3          7.000000        2.645751        Unweighted events, alpha=0.520876
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+    dy                   3.289829        1.343072                                      
+                         6.000000        2.449490        Unweighted events, alpha=0.548305
+      => Product of prop_bintautau_bin3_dy[6.00,0.03,43.60] and const [0.1667] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.356306        0.178153                                      
+                         4.000000        2.000000        Unweighted events, alpha=0.089077
+      => Product of prop_bintautau_bin3_ttjets[4.00,0.00,38.96] and const [0.2500] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+4          4.022214        2.395124        total sum                     
+4          4.022214        2.395124        excluding marked processes    
+4          3.000000        1.732051        Unweighted events, alpha=1.340738
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+    dy                   3.843120        2.391773                                      
+                         3.000000        1.732051        Unweighted events, alpha=1.281040
+      => Product of prop_bintautau_bin4_dy[3.00,0.00,36.46] and const [0.3333] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.179094        0.126639                                      
+                         2.000000        1.414214        Unweighted events, alpha=0.089547
+      => Product of prop_bintautau_bin4_ttjets[2.00,0.00,33.79] and const [0.5000] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+5          2.037607        2.012928        total sum                     
+5          2.037607        2.012928        excluding marked processes    
+5          1.000000        1.000000        Unweighted events, alpha=2.037607
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+    dy                   1.590201        1.995007                                      
+      => Poisson not viable, prop_bintautau_bin5_dy[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    ttjets               0.447406        0.268005                                      
+                         3.000000        1.732051        Unweighted events, alpha=0.149135
+      => Product of prop_bintautau_bin5_ttjets[3.00,0.00,36.46] and const [0.3333] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+6          3.841410        2.524261        total sum                     
+6          3.841410        2.524261        excluding marked processes    
+6          2.000000        1.414214        Unweighted events, alpha=1.920705
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+    dy                   3.841410        2.509873                                      
+                         2.000000        1.414214        Unweighted events, alpha=1.920705
+      => Product of prop_bintautau_bin6_dy[2.00,0.00,33.79] and const [0.5000] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.000000        0.269125                                      
+      => Poisson not viable, prop_bintautau_bin6_ttjets[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+7          10.535701       3.419428        total sum                     
+7          10.535701       3.419428        excluding marked processes    
+7          9.000000        3.000000        Unweighted events, alpha=1.170633
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+    dy                   6.659486        2.915019                                      
+                         5.000000        2.236068        Unweighted events, alpha=1.331897
+      => Product of prop_bintautau_bin7_dy[5.00,0.01,41.33] and const [0.2000] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.876215        0.441759                                      
+                         4.000000        2.000000        Unweighted events, alpha=0.219054
+      => Product of prop_bintautau_bin7_ttjets[4.00,0.00,38.96] and const [0.2500] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  3.000000        1.732051                                      
+                         3.000000        1.732051        Unweighted events, alpha=1.000000
+      => Product of prop_bintautau_bin7_qcd[3.00,0.00,36.46] and const [0.3333] to be Poisson constrained
+  ----------------------------------------------------------
+------------------------------------------------------------
+8          12.512527       3.523754        total sum                     
+8          12.512527       3.523754        excluding marked processes    
+8          13.000000       3.605551        Unweighted events, alpha=0.962502
+  => Total parameter prop_bintautau_bin8[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+9          8.436866        3.700476        total sum                     
+9          8.436866        3.700476        excluding marked processes    
+9          5.000000        2.236068        Unweighted events, alpha=1.687373
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+    dy                   6.687203        3.654289                                      
+                         3.000000        1.732051        Unweighted events, alpha=2.229068
+      => Product of prop_bintautau_bin9_dy[3.00,0.00,36.46] and const [0.3333] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               1.749663        0.582833                                      
+                         9.000000        3.000000        Unweighted events, alpha=0.194407
+      => Product of prop_bintautau_bin9_ttjets[9.00,0.20,49.98] and const [0.1111] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+10         25.108641       4.398747        total sum                     
+10         25.108637       4.398747        excluding marked processes    
+10         33.000000       5.744563        Unweighted events, alpha=0.760868
+  => Total parameter prop_bintautau_bin10[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+11         19.238660       4.992084        total sum                     
+11         19.238660       4.992084        excluding marked processes    
+11         15.000000       3.872983        Unweighted events, alpha=1.282577
+  => Total parameter prop_bintautau_bin11[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+12         12.046053       3.775224        total sum                     
+12         12.046053       3.775224        excluding marked processes    
+12         10.000000       3.162278        Unweighted events, alpha=1.204605
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+    dy                   10.972404       3.718016                                      
+                         9.000000        3.000000        Unweighted events, alpha=1.219156
+      => Product of prop_bintautau_bin12_dy[9.00,0.20,49.98] and const [0.1111] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               1.073650        0.654734                                      
+                         3.000000        1.732051        Unweighted events, alpha=0.357883
+      => Product of prop_bintautau_bin12_ttjets[3.00,0.00,36.46] and const [0.3333] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+13         13.135509       3.762613        total sum                     
+13         13.135509       3.762613        excluding marked processes    
+13         12.000000       3.464102        Unweighted events, alpha=1.094626
+  => Total parameter prop_bintautau_bin13[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+14         12.700424       2.955730        total sum                     
+14         12.700424       2.955730        excluding marked processes    
+14         18.000000       4.242641        Unweighted events, alpha=0.705579
+  => Total parameter prop_bintautau_bin14[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+15         10.181014       2.933241        total sum                     
+15         10.181014       2.933241        excluding marked processes    
+15         12.000000       3.464102        Unweighted events, alpha=0.848418
+  => Total parameter prop_bintautau_bin15[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+16         5.026284        1.844401        total sum                     
+16         5.026284        1.844401        excluding marked processes    
+16         7.000000        2.645751        Unweighted events, alpha=0.718041
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000000        0.000000                                      
+                         18.000000       4.242641        Unweighted events, alpha=0.000000
+      => Parameter prop_bintautau_bin16_sinal[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    dy                   4.928020        1.815617                                      
+                         7.000000        2.645751        Unweighted events, alpha=0.704003
+      => Product of prop_bintautau_bin16_dy[7.00,0.07,45.79] and const [0.1429] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.098265        0.324577                                      
+      => Poisson not viable, prop_bintautau_bin16_ttjets[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+17         9.308004        2.396044        total sum                     
+17         9.307994        2.396044        excluding marked processes    
+17         15.000000       3.872983        Unweighted events, alpha=0.620534
+  => Total parameter prop_bintautau_bin17[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+18         7.567440        2.540427        total sum                     
+18         7.567408        2.540427        excluding marked processes    
+18         9.000000        3.000000        Unweighted events, alpha=0.840827
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000032        0.000031                                      
+                         1.000000        1.000000        Unweighted events, alpha=0.000032
+      => Product of prop_bintautau_bin18_sinal[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    dy                   6.567408        2.321310                                      
+                         8.000000        2.828427        Unweighted events, alpha=0.820926
+      => Product of prop_bintautau_bin18_dy[8.00,0.12,47.91] and const [0.1250] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.000000        0.255519                                      
+      => Poisson not viable, prop_bintautau_bin18_ttjets[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    qcd                  1.000000        1.000000                                      
+                         1.000000        1.000000        Unweighted events, alpha=1.000000
+      => Product of prop_bintautau_bin18_qcd[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+------------------------------------------------------------
+19         4.206628        1.661781        total sum                     
+19         4.206598        1.661781        excluding marked processes    
+19         6.000000        2.449490        Unweighted events, alpha=0.701105
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000030        0.000015                                      
+                         4.000000        2.000000        Unweighted events, alpha=0.000007
+      => Product of prop_bintautau_bin19_sinal[4.00,0.00,38.96] and const [0.2500] to be Poisson constrained
+  ----------------------------------------------------------
+    dy                   3.830008        1.641379                                      
+                         5.000000        2.236068        Unweighted events, alpha=0.766002
+      => Product of prop_bintautau_bin19_dy[5.00,0.01,41.33] and const [0.2000] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.376590        0.259596                                      
+                         2.000000        1.414214        Unweighted events, alpha=0.188295
+      => Product of prop_bintautau_bin19_ttjets[2.00,0.00,33.79] and const [0.5000] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+20         4.116638        1.470252        total sum                     
+20         4.116591        1.470252        excluding marked processes    
+20         8.000000        2.828427        Unweighted events, alpha=0.514580
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000047        0.000045                                      
+                         1.000000        1.000000        Unweighted events, alpha=0.000047
+      => Product of prop_bintautau_bin20_sinal[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    dy                   3.837636        1.450499                                      
+                         7.000000        2.645751        Unweighted events, alpha=0.548234
+      => Product of prop_bintautau_bin20_dy[7.00,0.07,45.79] and const [0.1429] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.278955        0.240193                                      
+                         1.000000        1.000000        Unweighted events, alpha=0.278955
+      => Product of prop_bintautau_bin20_ttjets[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+21         2.812918        1.596448        total sum                     
+21         2.812914        1.596448        excluding marked processes    
+21         3.000000        1.732051        Unweighted events, alpha=0.937639
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000005        0.000004                                      
+                         1.000000        1.000000        Unweighted events, alpha=0.000005
+      => Product of prop_bintautau_bin21_sinal[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    dy                   1.643639        1.224367                                      
+                         2.000000        1.414214        Unweighted events, alpha=0.821819
+      => Product of prop_bintautau_bin21_dy[2.00,0.00,33.79] and const [0.5000] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.169275        0.222643                                      
+      => Poisson not viable, prop_bintautau_bin21_ttjets[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    qcd                  1.000000        1.000000                                      
+                         1.000000        1.000000        Unweighted events, alpha=1.000000
+      => Product of prop_bintautau_bin21_qcd[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+------------------------------------------------------------
+22         1.186254        1.105619        total sum                     
+22         1.186237        1.105619        excluding marked processes    
+22         1.000000        1.000000        Unweighted events, alpha=1.186254
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000017        0.000017                                      
+                         1.000000        1.000000        Unweighted events, alpha=0.000017
+      => Product of prop_bintautau_bin22_sinal[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    dy                   1.095673        1.094683                                      
+                         1.000000        1.000000        Unweighted events, alpha=1.095673
+      => Product of prop_bintautau_bin22_dy[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.090563        0.155120                                      
+      => Poisson not viable, prop_bintautau_bin22_ttjets[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+23         3.192507        1.486507        total sum                     
+23         3.192506        1.486507        excluding marked processes    
+23         5.000000        2.236068        Unweighted events, alpha=0.638501
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000000        0.000000                                      
+                         1.000000        1.000000        Unweighted events, alpha=0.000000
+      => Product of prop_bintautau_bin23_sinal[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    dy                   2.192506        1.096256                                      
+                         4.000000        2.000000        Unweighted events, alpha=0.548127
+      => Product of prop_bintautau_bin23_dy[4.00,0.00,38.96] and const [0.2500] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.000000        0.089023                                      
+      => Poisson not viable, prop_bintautau_bin23_ttjets[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    qcd                  1.000000        1.000000                                      
+                         1.000000        1.000000        Unweighted events, alpha=1.000000
+      => Product of prop_bintautau_bin23_qcd[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+------------------------------------------------------------
+24         4.319408        1.864108        total sum                     
+24         4.319345        1.864108        excluding marked processes    
+24         5.000000        2.236068        Unweighted events, alpha=0.863882
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000064        0.000032                                      
+                         4.000000        2.000000        Unweighted events, alpha=0.000016
+      => Product of prop_bintautau_bin24_sinal[4.00,0.00,38.96] and const [0.2500] to be Poisson constrained
+  ----------------------------------------------------------
+    dy                   3.230144        1.570650                                      
+                         4.000000        2.000000        Unweighted events, alpha=0.807536
+      => Product of prop_bintautau_bin24_dy[4.00,0.00,38.96] and const [0.2500] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.089201        0.089201                                      
+                         1.000000        1.000000        Unweighted events, alpha=0.089201
+      => Product of prop_bintautau_bin24_ttjets[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  1.000000        1.000000                                      
+                         1.000000        1.000000        Unweighted events, alpha=1.000000
+      => Product of prop_bintautau_bin24_qcd[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+------------------------------------------------------------
+25         1.820726        0.956489        total sum                     
+25         1.820660        0.956489        excluding marked processes    
+25         4.000000        2.000000        Unweighted events, alpha=0.455181
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000065        0.000046                                      
+                         2.000000        1.414214        Unweighted events, alpha=0.000033
+      => Product of prop_bintautau_bin25_sinal[2.00,0.00,33.79] and const [0.5000] to be Poisson constrained
+  ----------------------------------------------------------
+    dy                   1.642205        0.948129                                      
+                         3.000000        1.732051        Unweighted events, alpha=0.547402
+      => Product of prop_bintautau_bin25_dy[3.00,0.00,36.46] and const [0.3333] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.178455        0.126187                                      
+                         2.000000        1.414214        Unweighted events, alpha=0.089227
+      => Product of prop_bintautau_bin25_ttjets[2.00,0.00,33.79] and const [0.5000] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+26         5.281438        1.947978        total sum                     
+26         5.281420        1.947978        excluding marked processes    
+26         7.000000        2.645751        Unweighted events, alpha=0.754491
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000018        0.000012                                      
+                         2.000000        1.414214        Unweighted events, alpha=0.000009
+      => Product of prop_bintautau_bin26_sinal[2.00,0.00,33.79] and const [0.5000] to be Poisson constrained
+  ----------------------------------------------------------
+    dy                   3.281420        1.339634                                      
+                         6.000000        2.449490        Unweighted events, alpha=0.546903
+      => Product of prop_bintautau_bin26_dy[6.00,0.03,43.60] and const [0.1667] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+    qcd                  2.000000        1.414214                                      
+                         2.000000        1.414214        Unweighted events, alpha=1.000000
+      => Product of prop_bintautau_bin26_qcd[2.00,0.00,33.79] and const [0.5000] to be Poisson constrained
+  ----------------------------------------------------------
+------------------------------------------------------------
+27         4.927362        1.761746        total sum                     
+27         4.927286        1.761746        excluding marked processes    
+27         8.000000        2.828427        Unweighted events, alpha=0.615920
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000077        0.000043                                      
+                         3.000000        1.732051        Unweighted events, alpha=0.000026
+      => Product of prop_bintautau_bin27_sinal[3.00,0.00,36.46] and const [0.3333] to be Poisson constrained
+  ----------------------------------------------------------
+    dy                   3.828584        1.447069                                      
+                         7.000000        2.645751        Unweighted events, alpha=0.546941
+      => Product of prop_bintautau_bin27_dy[7.00,0.07,45.79] and const [0.1429] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.098702        0.098702                                      
+                         1.000000        1.000000        Unweighted events, alpha=0.098702
+      => Product of prop_bintautau_bin27_ttjets[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  1.000000        1.000000                                      
+                         1.000000        1.000000        Unweighted events, alpha=1.000000
+      => Product of prop_bintautau_bin27_qcd[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+------------------------------------------------------------
+28         5.733903        2.346876        total sum                     
+28         5.733841        2.346876        excluding marked processes    
+28         6.000000        2.449490        Unweighted events, alpha=0.955651
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000062        0.000028                                      
+                         5.000000        2.236068        Unweighted events, alpha=0.000012
+      => Product of prop_bintautau_bin28_sinal[5.00,0.01,41.33] and const [0.2000] to be Poisson constrained
+  ----------------------------------------------------------
+    dy                   1.644818        1.224704                                      
+                         2.000000        1.414214        Unweighted events, alpha=0.822409
+      => Product of prop_bintautau_bin28_dy[2.00,0.00,33.79] and const [0.5000] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.089023        0.089023                                      
+                         1.000000        1.000000        Unweighted events, alpha=0.089023
+      => Product of prop_bintautau_bin28_ttjets[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  4.000000        2.000000                                      
+                         4.000000        2.000000        Unweighted events, alpha=1.000000
+      => Product of prop_bintautau_bin28_qcd[4.00,0.00,38.96] and const [0.2500] to be Poisson constrained
+  ----------------------------------------------------------
+------------------------------------------------------------
+29         3.516118        1.704105        total sum                     
+29         3.515893        1.704105        excluding marked processes    
+29         4.000000        2.000000        Unweighted events, alpha=0.879030
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000225        0.000094                                      
+                         6.000000        2.449490        Unweighted events, alpha=0.000037
+      => Product of prop_bintautau_bin29_sinal[6.00,0.03,43.60] and const [0.1667] to be Poisson constrained
+  ----------------------------------------------------------
+    dy                   2.248292        1.365377                                      
+                         3.000000        1.732051        Unweighted events, alpha=0.749431
+      => Product of prop_bintautau_bin29_dy[3.00,0.00,36.46] and const [0.3333] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.267601        0.199300                                      
+                         2.000000        1.414214        Unweighted events, alpha=0.133800
+      => Product of prop_bintautau_bin29_ttjets[2.00,0.00,33.79] and const [0.5000] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  1.000000        1.000000                                      
+                         1.000000        1.000000        Unweighted events, alpha=1.000000
+      => Product of prop_bintautau_bin29_qcd[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+------------------------------------------------------------
+30         5.950398        2.290902        total sum                     
+30         5.950290        2.290902        excluding marked processes    
+30         7.000000        2.645751        Unweighted events, alpha=0.850057
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000108        0.000045                                      
+                         6.000000        2.449490        Unweighted events, alpha=0.000018
+      => Product of prop_bintautau_bin30_sinal[6.00,0.03,43.60] and const [0.1667] to be Poisson constrained
+  ----------------------------------------------------------
+    dy                   2.861267        1.496765                                      
+                         4.000000        2.000000        Unweighted events, alpha=0.715317
+      => Product of prop_bintautau_bin30_dy[4.00,0.00,38.96] and const [0.2500] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.089023        0.089023                                      
+                         1.000000        1.000000        Unweighted events, alpha=0.089023
+      => Product of prop_bintautau_bin30_ttjets[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  3.000000        1.732051                                      
+                         3.000000        1.732051        Unweighted events, alpha=1.000000
+      => Product of prop_bintautau_bin30_qcd[3.00,0.00,36.46] and const [0.3333] to be Poisson constrained
+  ----------------------------------------------------------
+------------------------------------------------------------
+31         3.375230        1.344381        total sum                     
+31         3.374837        1.344381        excluding marked processes    
+31         6.000000        2.449490        Unweighted events, alpha=0.562538
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000394        0.000142                                      
+                         8.000000        2.828427        Unweighted events, alpha=0.000049
+      => Product of prop_bintautau_bin31_sinal[8.00,0.12,47.91] and const [0.1250] to be Poisson constrained
+  ----------------------------------------------------------
+    dy                   3.285814        1.341431                                      
+                         6.000000        2.449490        Unweighted events, alpha=0.547636
+      => Product of prop_bintautau_bin31_dy[6.00,0.03,43.60] and const [0.1667] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.089023        0.089023                                      
+                         1.000000        1.000000        Unweighted events, alpha=0.089023
+      => Product of prop_bintautau_bin31_ttjets[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+32         3.193846        1.484259        total sum                     
+32         3.193645        1.484259        excluding marked processes    
+32         5.000000        2.236068        Unweighted events, alpha=0.638769
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000201        0.000077                                      
+                         7.000000        2.645751        Unweighted events, alpha=0.000029
+      => Product of prop_bintautau_bin32_sinal[7.00,0.07,45.79] and const [0.1429] to be Poisson constrained
+  ----------------------------------------------------------
+    dy                   2.193645        1.096825                                      
+                         4.000000        2.000000        Unweighted events, alpha=0.548411
+      => Product of prop_bintautau_bin32_dy[4.00,0.00,38.96] and const [0.2500] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+    qcd                  1.000000        1.000000                                      
+                         1.000000        1.000000        Unweighted events, alpha=1.000000
+      => Product of prop_bintautau_bin32_qcd[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+------------------------------------------------------------
+33         2.365978        1.100922        total sum                     
+33         2.365538        1.100922        excluding marked processes    
+33         5.000000        2.236068        Unweighted events, alpha=0.473196
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000440        0.000156                                      
+                         8.000000        2.828427        Unweighted events, alpha=0.000055
+      => Product of prop_bintautau_bin33_sinal[8.00,0.12,47.91] and const [0.1250] to be Poisson constrained
+  ----------------------------------------------------------
+    dy                   2.187380        1.093690                                      
+                         4.000000        2.000000        Unweighted events, alpha=0.546845
+      => Product of prop_bintautau_bin33_dy[4.00,0.00,38.96] and const [0.2500] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.178158        0.125977                                      
+                         2.000000        1.414214        Unweighted events, alpha=0.089079
+      => Product of prop_bintautau_bin33_ttjets[2.00,0.00,33.79] and const [0.5000] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+34         0.637151        0.554117        total sum                     
+34         0.636324        0.554117        excluding marked processes    
+34         1.000000        1.000000        Unweighted events, alpha=0.637151
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000828        0.000216                                      
+                         15.000000       3.872983        Unweighted events, alpha=0.000055
+      => Parameter prop_bintautau_bin34_sinal[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    dy                   0.546845        0.546845                                      
+                         1.000000        1.000000        Unweighted events, alpha=0.546845
+      => Product of prop_bintautau_bin34_dy[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.089479        0.089479                                      
+                         1.000000        1.000000        Unweighted events, alpha=0.089479
+      => Product of prop_bintautau_bin34_ttjets[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+35         1.641289        1.226812        total sum                     
+35         1.640693        1.226812        excluding marked processes    
+35         2.000000        1.414214        Unweighted events, alpha=0.820644
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000595        0.000151                                      
+                         16.000000       4.000000        Unweighted events, alpha=0.000037
+      => Parameter prop_bintautau_bin35_sinal[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    dy                   1.640693        1.222853                                      
+                         2.000000        1.414214        Unweighted events, alpha=0.820347
+      => Product of prop_bintautau_bin35_dy[2.00,0.00,33.79] and const [0.5000] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.000000        0.098470                                      
+      => Poisson not viable, prop_bintautau_bin35_ttjets[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+36         1.184215        0.778925        total sum                     
+36         1.183371        0.778925        excluding marked processes    
+36         2.000000        1.414214        Unweighted events, alpha=0.592108
+  => Number of weighted events is below Poisson threshold
+    sinal                0.000844        0.000187                                      
+                         20.000000       4.472136        Unweighted events, alpha=0.000042
+      => Parameter prop_bintautau_bin36_sinal[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    dy                   1.094348        0.773821                                      
+                         2.000000        1.414214        Unweighted events, alpha=0.547174
+      => Product of prop_bintautau_bin36_dy[2.00,0.00,33.79] and const [0.5000] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.089023        0.089023                                      
+                         1.000000        1.000000        Unweighted events, alpha=0.089023
+      => Product of prop_bintautau_bin36_ttjets[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+37         2.641651        1.377359        total sum                     
+37         2.640535        1.377359        excluding marked processes    
+37         4.000000        2.000000        Unweighted events, alpha=0.660413
+  => Number of weighted events is below Poisson threshold
+    sinal                0.001116        0.000204                                      
+                         30.000000       5.477226        Unweighted events, alpha=0.000037
+      => Parameter prop_bintautau_bin37_sinal[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    dy                   1.640535        0.947163                                      
+                         3.000000        1.732051        Unweighted events, alpha=0.546845
+      => Product of prop_bintautau_bin37_dy[3.00,0.00,36.46] and const [0.3333] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+    qcd                  1.000000        1.000000                                      
+                         1.000000        1.000000        Unweighted events, alpha=1.000000
+      => Product of prop_bintautau_bin37_qcd[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+------------------------------------------------------------
+38         1.637583        1.143313        total sum                     
+38         1.636051        1.143313        excluding marked processes    
+38         2.000000        1.414214        Unweighted events, alpha=0.818792
+  => Number of weighted events is below Poisson threshold
+    sinal                0.001532        0.000262                                      
+                         34.000000       5.830952        Unweighted events, alpha=0.000045
+      => Parameter prop_bintautau_bin38_sinal[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    dy                   0.547028        0.547028                                      
+                         1.000000        1.000000        Unweighted events, alpha=0.547028
+      => Product of prop_bintautau_bin38_dy[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.089023        0.089023                                      
+                         1.000000        1.000000        Unweighted events, alpha=0.089023
+      => Product of prop_bintautau_bin38_ttjets[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  1.000000        1.000000                                      
+                         1.000000        1.000000        Unweighted events, alpha=1.000000
+      => Product of prop_bintautau_bin38_qcd[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+------------------------------------------------------------
+39         0.648542        1.226193        total sum                     
+39         0.636257        1.226193        excluding marked processes    
+39         0.000000        0.000000        Unweighted events, alpha=inf  
+  => Number of weighted events is below Poisson threshold
+    sinal                0.012285        0.000791                                      
+                         241.000000      15.524175       Unweighted events, alpha=0.000051
+      => Parameter prop_bintautau_bin39_sinal[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    dy                   0.547234        1.222957                                      
+      => Poisson not viable, prop_bintautau_bin39_dy[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    ttjets               0.089023        0.089023                                      
+                         1.000000        1.000000        Unweighted events, alpha=0.089023
+      => Product of prop_bintautau_bin39_ttjets[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+40         2.209123        1.101730        total sum                     
+40         2.187380        1.101729        excluding marked processes    
+40         4.000000        2.000000        Unweighted events, alpha=0.552281
+  => Number of weighted events is below Poisson threshold
+    sinal                0.021743        0.000981                                      
+                         491.000000      22.158520       Unweighted events, alpha=0.000044
+      => Parameter prop_bintautau_bin40_sinal[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    dy                   2.187380        1.093690                                      
+                         4.000000        2.000000        Unweighted events, alpha=0.546845
+      => Product of prop_bintautau_bin40_dy[4.00,0.00,38.96] and const [0.2500] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.000000        0.132849                                      
+      => Poisson not viable, prop_bintautau_bin40_ttjets[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+41         1.112131        0.779743        total sum                     
+41         1.093889        0.779742        excluding marked processes    
+41         2.000000        1.414214        Unweighted events, alpha=0.556066
+  => Number of weighted events is below Poisson threshold
+    sinal                0.018243        0.000899                                      
+                         411.000000      20.273135       Unweighted events, alpha=0.000044
+      => Parameter prop_bintautau_bin41_sinal[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    dy                   1.093889        0.773496                                      
+                         2.000000        1.414214        Unweighted events, alpha=0.546944
+      => Product of prop_bintautau_bin41_dy[2.00,0.00,33.79] and const [0.5000] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.000000        0.098497                                      
+      => Poisson not viable, prop_bintautau_bin41_ttjets[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+42         1.175855        0.821350        total sum                     
+42         1.151718        0.821349        excluding marked processes    
+42         2.000000        1.414214        Unweighted events, alpha=0.587928
+  => Number of weighted events is below Poisson threshold
+    sinal                0.024137        0.001068                                      
+                         510.000000      22.583180       Unweighted events, alpha=0.000047
+      => Parameter prop_bintautau_bin42_sinal[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    dy                   1.151718        0.815421                                      
+                         2.000000        1.414214        Unweighted events, alpha=0.575859
+      => Product of prop_bintautau_bin42_dy[2.00,0.00,33.79] and const [0.5000] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.000000        0.098504                                      
+      => Poisson not viable, prop_bintautau_bin42_ttjets[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+43         0.599876        0.548383        total sum                     
+43         0.548381        0.548381        excluding marked processes    
+43         1.000000        1.000000        Unweighted events, alpha=0.599876
+  => Number of weighted events is below Poisson threshold
+    sinal                0.051495        0.001509                                      
+                         1165.000000     34.132096       Unweighted events, alpha=0.000044
+      => Parameter prop_bintautau_bin43_sinal[0.00,-7.00,7.00] to be Gaussian constrained
+  ----------------------------------------------------------
+    dy                   0.548381        0.548381                                      
+                         1.000000        1.000000        Unweighted events, alpha=0.548381
+      => Product of prop_bintautau_bin43_dy[1.00,0.00,30.85] and const [1.0000] to be Poisson constrained
+  ----------------------------------------------------------
+    ttjets               0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+    qcd                  0.000000        0.000000                                      
+      => Error is zero, ignore      
+  ----------------------------------------------------------
+------------------------------------------------------------
+Channel mutau will use autoMCStats with settings: event-threshold=10, include-signal=0, hist-mode=1
+Channel tautau will use autoMCStats with settings: event-threshold=10, include-signal=0, hist-mode=1

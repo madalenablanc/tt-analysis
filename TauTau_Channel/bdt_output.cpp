@@ -8,6 +8,9 @@
 #include <THStack.h>
 #include <TApplication.h>
 #include <TAxis.h>
+#include <TNamed.h>
+#include <iostream>
+#include <string>
 
 int main() { // plots bdt output
 
@@ -20,14 +23,25 @@ int main() { // plots bdt output
     TFile *fileSinal = TFile::Open("TMVApp_sinal.root");
     TFile *fileDados = TFile::Open("TMVApp_dados.root");
 
-    // Extrair os histogramas dos arquivos
-    TH1F *histDY = (TH1F*)fileDY->Get("MVA_BDT");
-    TH1F *histQCD = (TH1F*)fileQCD->Get("MVA_BDT");
-    TH1F *histTTJets = (TH1F*)fileTTJets->Get("MVA_BDT");
-    TH1F *histSinal = (TH1F*)fileSinal->Get("MVA_BDT");
-    TH1F *histDados = (TH1F*)fileDados->Get("MVA_BDT");
+    gROOT->SetBatch(kTRUE);
+    for (TFile* file : {fileDY, fileQCD, fileTTJets, fileSinal, fileDados}) {
+        auto* policy = file && !file->IsZombie()
+            ? dynamic_cast<TNamed*>(file->Get("normalization_policy")) : nullptr;
+        if (!policy || std::string(policy->GetTitle()) != "plot_m_double_arm_v1" ||
+            !dynamic_cast<TH1D*>(file->Get("MVA_BDT"))) {
+            std::cerr << "Run python3 apply_bdt.py before plotting BDT outputs." << std::endl;
+            return 1;
+        }
+    }
 
-    TH1F sum_bkg;
+    // Extrair os histogramas dos arquivos
+    TH1D *histDY = (TH1D*)fileDY->Get("MVA_BDT");
+    TH1D *histQCD = (TH1D*)fileQCD->Get("MVA_BDT");
+    TH1D *histTTJets = (TH1D*)fileTTJets->Get("MVA_BDT");
+    TH1D *histSinal = (TH1D*)fileSinal->Get("MVA_BDT");
+    TH1D *histDados = (TH1D*)fileDados->Get("MVA_BDT");
+
+    TH1D sum_bkg;
 
     histDY->Rebin(4); // Reagrupa em 20 bins (80/4 = 20)
     histQCD->Rebin(4);
@@ -35,24 +49,14 @@ int main() { // plots bdt output
     histSinal->Rebin(4);
     histDados->Rebin(4);
 
-   histDY->Scale(72.5/histDY->Integral()); // pesos
-    histQCD->Scale(24.1/histQCD->Integral());
-    histTTJets->Scale(6.98/histTTJets->Integral());
-    histSinal->Scale(8.89e-2*1000/histSinal->Integral());
-    //    histDados->Scale(0.13);
+    // Backgrounds already carry the physical weights used by plot_m.py.
+    histSinal->Scale(1000.0); // Display only.
 
     sum_bkg=*histDY;
     sum_bkg.Add(histQCD);
     sum_bkg.Add(histTTJets);
     sum_bkg.SetFillColor(kGray+1);
     sum_bkg.SetFillStyle(3354);
-
-        for (int i = 1; i <= sum_bkg.GetNbinsX(); ++i) {
-           double content = sum_bkg.GetBinContent(i);
-           double error = sqrt(content);
-           sum_bkg.SetBinError(i, error);
-        }
-
 
     // Criar um TCanvas para desenhar o histograma
     TCanvas *canvas = new TCanvas("canvas", "Stacked Histogram", 800, 600);
@@ -101,7 +105,7 @@ int main() { // plots bdt output
     legend->SetFillColor(0);
     legend->Draw();
     stack->GetXaxis()->SetTitle("BDT output");
-    stack->GetYaxis()->SetTitle("Arbitrary units");
+    stack->GetYaxis()->SetTitle("Events");
 
     // Mostrar o canvas
     canvas->Draw();

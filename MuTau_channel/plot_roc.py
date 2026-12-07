@@ -124,10 +124,10 @@ def main():
     ax.legend(fontsize=12, frameon=False, loc="lower left",
               handlelength=2.2, handletextpad=0.6)
 
-    # CMS-TOTEM style header
-    ax.text(0.01, 1.04, "CMS-TOTEM", transform=ax.transAxes,
+    # CMS style header
+    ax.text(0.01, 1.04, "CMS", transform=ax.transAxes,
             fontsize=16, fontweight="bold", va="bottom")
-    ax.text(0.01, 1.005, "Preliminary", transform=ax.transAxes,
+    ax.text(0.01, 1.005, "Work in progress", transform=ax.transAxes,
             fontsize=13, fontstyle="italic", va="bottom")
     ax.text(1.0, 1.04, r"54.9 fb$^{-1}$ (13 TeV)", transform=ax.transAxes,
             fontsize=12, ha="right", va="bottom")

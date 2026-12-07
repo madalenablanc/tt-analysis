@@ -1,0 +1,31 @@
+Filling histograms...
+Filling histograms: DATA
+Filling histograms: DY
+Filling histograms: QCD
+Filling histograms: TTJETS
+Filling histograms: COMPLETE
+CR_AUDIT DY data=167 dy=182.937 qcd=11 ttjets=3.40097 background=197.338 applied_background_scale=1 data/background=0.846266 data/background_before_scale=0.846266
+CR_AUDIT TT data=32 dy=4.24387 qcd=3 ttjets=47.5216 background=54.7655 applied_background_scale=1 data/background=0.58431 data/background_before_scale=0.58431
+CR_AUDIT QCD data=272 dy=66.4463 qcd=114 ttjets=99.6901 background=280.136 applied_background_scale=2 data/background=0.970956 data/background_before_scale=1.94191
+DY CR - Data events: 167
+DY CR - DY MC events: 642
+DY CR - QCD events: 11
+DY CR - ttjets MC events: 95
+TT CR - Data events: 32
+TT CR - DY MC events: 7
+TT CR - QCD events: 3
+TT CR - ttjets MC events: 1329
+QCD CR - Data events: 272
+QCD CR - DY MC events: 151
+QCD CR - QCD events: 57
+QCD CR - ttjets MC events: 1392
+Creating plots...
+DY     data=    167  DY=   182.9  tt=     3.4  QCD=   11.0  total=   197.3  data/bkg=0.85  chi2/ndf=11.1/12
+TT     data=     32  DY=     4.2  tt=    47.5  QCD=    3.0  total=    54.8  data/bkg=0.58  chi2/ndf=47.2/7
+QCD    data=    272  DY=    66.4  tt=    99.7  QCD=  114.0  total=   280.1  data/bkg=0.97  chi2/ndf=26.2/16
+All control region plots created successfully!
+Generated 12 plots:
+  DY Control Region: DY (yellow) on top - DY dominates
+  TT Control Region: TT (green) on top - TT dominates
+  QCD Control Region: QCD (red) on top - QCD dominates
+Check the output_plots_cr/ directory for all generated plots.

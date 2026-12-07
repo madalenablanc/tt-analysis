@@ -1,0 +1,32 @@
+============================================================
+Analyzing bin errors for: prop_binmutau
+Poisson cut-off: 10
+Processes excluded for sums: sinal
+============================================================
+Bin        Contents        Error           Notes                         
+0          953.993530      24.306225       total sum                     
+0          953.993530      24.306225       excluding marked processes    
+0          1540.000000     39.242834       Unweighted events, alpha=0.619476
+  => Total parameter prop_binmutau_bin0[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+1          590.023256      15.198250       total sum                     
+1          590.023087      15.198250       excluding marked processes    
+1          1507.000000     38.820098       Unweighted events, alpha=0.391522
+  => Total parameter prop_binmutau_bin1[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+2          104.746410      7.693914        total sum                     
+2          104.742947      7.693914        excluding marked processes    
+2          185.000000      13.601471       Unweighted events, alpha=0.566197
+  => Total parameter prop_binmutau_bin2[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+3          23.255623       3.451149        total sum                     
+3          23.211577       3.451149        excluding marked processes    
+3          45.000000       6.708204        Unweighted events, alpha=0.516792
+  => Total parameter prop_binmutau_bin3[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+4          0.605096        0.143364        total sum                     
+4          0.573390        0.143362        excluding marked processes    
+4          16.000000       4.000000        Unweighted events, alpha=0.037819
+  => Total parameter prop_binmutau_bin4[0.00,-7.00,7.00] to be Gaussian constrained
+------------------------------------------------------------
+Channel mutau will use autoMCStats with settings: event-threshold=10, include-signal=0, hist-mode=1

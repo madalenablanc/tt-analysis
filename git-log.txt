@@ -1,0 +1,401 @@
+commit bf6ecdc382a399d61ca65693c8f94d9babcd86d3
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus975.cern.ch>
+Date:   Thu Jul 16 22:46:44 2026 +0200
+
+    corrected normalization for qcd CR in the mutau channel
+
+commit a082cd98c0a87dc6ead2b06414ca1dc577a36508
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus953.cern.ch>
+Date:   Tue Jul 14 21:11:11 2026 +0200
+
+    control region plots and plot style change
+
+commit b793eb6d250652559e645a0257f9d55c690a4425
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus930.cern.ch>
+Date:   Thu May 7 21:34:27 2026 +0200
+
+    normalization checkpoint
+
+commit a37079b2e2dfbfdbac9213718d4448cfdecb5b0d
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus976.cern.ch>
+Date:   Sun May 3 14:24:46 2026 +0200
+
+    SM sigma verification
+
+commit 2b1eb58f1a2079656a7735fcf391572b93954352
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus9113.cern.ch>
+Date:   Wed Apr 15 17:12:45 2026 +0200
+
+    normalization fix
+
+commit debb8ef8d3bfea0b584897a6b542b42a1b6840ae
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus964.cern.ch>
+Date:   Sun Apr 5 20:46:50 2026 +0200
+
+    cleaning up files
+
+commit f87dfb62074f6d4552e4264b214098dc4f41f673
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus987.cern.ch>
+Date:   Sun Apr 5 20:10:12 2026 +0200
+
+    checking results
+
+commit da22a21a60c819f77f1fdb42cb94e0807fd3b74a
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus975.cern.ch>
+Date:   Sun Apr 5 13:48:07 2026 +0200
+
+    normalization diagnosis
+
+commit 4c697ee9ff7fbfc7c9fdfd8956a74e65b325a635
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus916.cern.ch>
+Date:   Thu Apr 2 15:10:24 2026 +0200
+
+    update bdt and combine tool code
+
+commit 92a09804af417a42df40fbe2eabef888b7c16a86
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus999.cern.ch>
+Date:   Fri Jan 23 13:24:54 2026 +0100
+
+    checking proton merging weights
+
+commit f7b3af05308a653de18a838464641776b45dad15
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus9105.cern.ch>
+Date:   Tue Dec 16 20:33:30 2025 +0100
+
+    proton pool and merging changes
+
+commit 05f7d2c65cdf989e0835fd9961cd4ea8ac141453
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus969.cern.ch>
+Date:   Wed Dec 3 11:46:36 2025 +0100
+
+    Re-run phase0and run phase1 for qcd and data samples
+
+commit 0514e19e97e25403da30253ad36ec021c981b705
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus934.cern.ch>
+Date:   Tue Dec 2 13:53:39 2025 +0100
+
+    Add proton variables to qcd and data samples
+
+commit 104b4f5910c9e8dd972f29831860864a04e2caf0
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus952.cern.ch>
+Date:   Sun Nov 30 22:58:32 2025 +0100
+
+    Fixed signal weights and updated readme
+
+commit 9cd8314e29950197d7bde3a6ec7393006e4531b8
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus9105.cern.ch>
+Date:   Sat Nov 29 20:37:05 2025 +0100
+
+    back to plots looking reasonable
+
+commit 42bc2c4141a46093367001d01a4327a77bcb2953
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus913.cern.ch>
+Date:   Fri Nov 28 21:27:27 2025 +0100
+
+    changed input file for the signal code to the correct one
+
+commit a0bf172fe493fca8c2d2a9e8c6764632e06dfe5e
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus985.cern.ch>
+Date:   Fri Nov 28 17:58:22 2025 +0100
+
+    back to working point -> before saving proton related variables in mutau channel
+
+commit b7b0ba00a88f7d065633122b5afece654519bd3a
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus915.cern.ch>
+Date:   Thu Sep 11 17:18:06 2025 +0200
+
+    run signal code mutau channel
+
+commit f1a14faecb4c12eeb643be81bc5278e267c0bb9c
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus934.cern.ch>
+Date:   Tue Sep 9 13:13:44 2025 +0200
+
+    mutau channel -> adding pileup protons
+
+commit 403d304df9fb3c8cc47229581e1337975fa48669
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus996.cern.ch>
+Date:   Thu Sep 4 01:47:16 2025 +0200
+
+    phase0 complete for all samples
+
+commit a95cc5de7b118ba248bc59dd4f7081a9bd482503
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus948.cern.ch>
+Date:   Mon Sep 1 21:28:59 2025 +0200
+
+    MuTau_channel fase0 tweaks
+
+commit 4de8a584043f040b70a4070da3b18e8153b16ade
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus985.cern.ch>
+Date:   Thu Aug 28 21:55:13 2025 +0200
+
+    verify etau number of events
+
+commit 8ea5aa77e8791180ce9df1e4a7d779d3f5f6c4e9
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus996.cern.ch>
+Date:   Tue Aug 26 19:48:14 2025 +0200
+
+    fix etau signal scaling
+
+commit 97c96a2f8da1f10a470ec1a23eb8e96715b6b432
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus996.cern.ch>
+Date:   Tue Aug 26 19:19:01 2025 +0200
+
+    etau plotting -> TODO: fix signal not showing
+
+commit 987be56dacc3b54788826d6603086656326cdb42
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus996.cern.ch>
+Date:   Tue Aug 26 19:07:03 2025 +0200
+
+    etau fase0 and signal processing
+
+commit 7e8eab2ab8bc9b762fdde46997ea13a4ed38e5f1
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus996.cern.ch>
+Date:   Tue Aug 26 19:06:28 2025 +0200
+
+    mu tau processing fase0 data
+
+commit d78b649866a7ac16cf0cc319f39428317a679aec
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus979.cern.ch>
+Date:   Thu Aug 21 14:23:37 2025 +0200
+
+    etau channel
+
+commit da4ec21ab9e946d4bfcda2be884585d0a106742a
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus979.cern.ch>
+Date:   Thu Aug 21 13:34:21 2025 +0200
+
+    data fase1 with rdatadrame WORKING
+
+commit 1c46e45f69b04bdf6b565268d633168837a1b2b4
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus979.cern.ch>
+Date:   Thu Aug 21 13:28:08 2025 +0200
+
+    data fase1 -> rdataframe
+
+commit 3063206d09787ee7864ca067f8c592d7c09aeda7
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus979.cern.ch>
+Date:   Thu Aug 21 13:10:07 2025 +0200
+
+    mutau channel data processing
+
+commit 058ea174799af50200f10db28d5f96b02d2d63fb
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus912.cern.ch>
+Date:   Sun Aug 17 02:58:07 2025 +0200
+
+    change ttjets phase1 over to cpp -> improve thread safety and memory leaks happening in python
+
+commit 3523ed6ee1fe05db06378000a93118542d924251
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus968.cern.ch>
+Date:   Wed Aug 6 19:18:06 2025 +0200
+
+    change phase1 code
+
+commit 09117e4cb797b4588a09b08f1550e59563041681
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus923.cern.ch>
+Date:   Tue Aug 5 19:48:02 2025 +0200
+
+    add mutau code and background analysis (fase0)
+
+commit 1c7ddbbdc79e635192c17eb937f38b1a895369e9
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus911.cern.ch>
+Date:   Tue Jul 22 19:45:32 2025 +0200
+
+    fixed missing n b jets on phase1 files and added parallelisation to ttJets phase0 code
+
+commit abd212a9ceb65c1ef12c1ee4a0dd7cb07fa8eea9
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus909.cern.ch>
+Date:   Fri Jul 11 00:18:21 2025 +0200
+
+    control region plots without pileup protons
+
+commit ad82fcf36c8968e089a720bff49a92ad6532ce1d
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus9118.cern.ch>
+Date:   Wed Jul 9 21:15:10 2025 +0200
+
+    fix n_b_jets type mismatch on adding pileup protons
+
+commit 630eee92d0b2a09ff177de363fa6b1bdd206a6a2
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus978.cern.ch>
+Date:   Sat Jul 5 01:28:20 2025 +0200
+
+    crs with weights like plot_m.cpp
+
+commit 128d11c9fc6e5656a8dbd725b4b4707c3da94f83
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus959.cern.ch>
+Date:   Thu Jul 3 20:44:48 2025 +0200
+
+    cr without ttjet selection, with weights
+
+commit 7a587bdb5d9fdd10d8734a91fdc353fbc9d67788
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus909.cern.ch>
+Date:   Tue Jul 1 21:28:19 2025 +0200
+
+    code for plot of control regions
+
+commit 463b1e1a634d54c07cf3220fb4fe04d0bf95c814
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus915.cern.ch>
+Date:   Mon Jun 23 10:59:12 2025 +0200
+
+    plot DY control region
+
+commit 68acc618aa5967b8a9fedb1c2ac7bc06353c6dc0
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus919.cern.ch>
+Date:   Thu Jun 12 23:46:43 2025 +0200
+
+    update plots for control regions
+
+commit 61755cee8a074ee092c18dec3546eedd931816a9
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus968.cern.ch>
+Date:   Thu Jun 12 14:01:45 2025 +0200
+
+    checking weights and control regions
+
+commit 56f67704e9441e4c312a82cf797a79a923649af3
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus901.cern.ch>
+Date:   Thu May 22 14:32:58 2025 +0200
+
+    update plots and bdt code
+
+commit 3961791f5923d91cae0c2bda886405014f4917bc
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus913.cern.ch>
+Date:   Sun Mar 23 19:54:35 2025 +0100
+
+    add matteos code
+
+commit db2bbcdbc25d173c234a0c51a3bf4cfaac382e7e
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus814.cern.ch>
+Date:   Sun Mar 9 18:25:30 2025 +0100
+
+    background parallel code
+
+commit 67cad1c177fc63a2f9dea2ba2ce879e4b18f252f
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus800.cern.ch>
+Date:   Sat Mar 1 19:03:31 2025 +0100
+
+    fix parallel execution code
+
+commit ac46e24822cdbf6b07af84faeff110ca53610410
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus800.cern.ch>
+Date:   Sat Mar 1 18:57:07 2025 +0100
+
+    fix parallel execution code
+
+commit 082ebb87af1e56ef7ddd756d57fdf1059f348058
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus951.cern.ch>
+Date:   Thu Feb 27 14:20:45 2025 +0100
+
+    background phase0 and phase1
+
+commit 4b9871af5f5df08ae14875caa2330054a1bab18c
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus925.cern.ch>
+Date:   Sat Feb 22 19:38:20 2025 +0100
+
+    checking number of events on files
+
+commit 4ebf618c0831f4bef9a360c74ffcd8d0a5f9c5b4
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus925.cern.ch>
+Date:   Sat Feb 22 19:36:36 2025 +0100
+
+    add ignore for cmsww folder
+
+commit 775a97c8cdc54302ca7032d273c4e49ffaefaabf
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus900.cern.ch>
+Date:   Sat Feb 22 18:08:08 2025 +0100
+
+    test for different selections and tidy up code
+
+commit f33756d0d177ccc6db3f00c370ff548541df6bfe
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus999.cern.ch>
+Date:   Thu Feb 20 15:43:48 2025 +0100
+
+    add test parallel code
+
+commit 04e2d86fddb5e72b4d766ed6e7c2a7344451ccdc
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus993.cern.ch>
+Date:   Thu Feb 13 16:30:37 2025 +0100
+
+    add tau cuts on signal
+
+commit 9e91d542d6175e6593e572d41a9f9481e2a2ea51
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus949.cern.ch>
+Date:   Fri Feb 7 12:23:27 2025 +0100
+
+    Fix correlation plots
+
+commit 3cd6a27b20526fde69fdf9e34f1dd76452cb3217
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus969.cern.ch>
+Date:   Tue Feb 4 23:35:00 2025 +0100
+
+    remove duplicate plots
+
+commit f01012ff641203a3b03b500be363ad49f7b1c534
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus969.cern.ch>
+Date:   Tue Feb 4 23:33:29 2025 +0100
+
+    generalize plots code
+
+commit 7d9dc368c38d2efae1cc3e8e155eb646456a2482
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus979.cern.ch>
+Date:   Mon Feb 3 20:16:42 2025 +0100
+
+    fix proton selection
+
+commit 596448d72762c62ba41ea385ff95785de3b0fc36
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus934.cern.ch>
+Date:   Sun Feb 2 22:26:57 2025 +0100
+
+    no protons pileup signal
+
+commit a695de6e96d4111dfca306eb2cb5dbc1b98b0e30
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus934.cern.ch>
+Date:   Sun Feb 2 22:25:44 2025 +0100
+
+    background code update
+
+commit fe19b85f36717c16c27f3c871ab242f92cfad93d
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus942.cern.ch>
+Date:   Fri Jan 24 12:54:05 2025 +0100
+
+    add plot axis labels
+
+commit cab2026b39bd70e98a1a810f3e9672397580d276
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus930.cern.ch>
+Date:   Thu Jan 23 18:18:00 2025 +0100
+
+    Add qcd background code
+
+commit c7dca1604fc1d5d260e47fd4e6077e7172854fe5
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus932.cern.ch>
+Date:   Tue Jan 21 12:54:20 2025 +0100
+
+    Fix proton inv mass calculation
+
+commit 12d23156a18de6dccb12f1122e6a392ce525db97
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus947.cern.ch>
+Date:   Mon Jan 20 01:09:05 2025 +0100
+
+    adding new plots
+
+commit ee20426e42336abf0d3e2f0b5b875e0f9ca9d068
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus965.cern.ch>
+Date:   Thu Jan 16 17:33:50 2025 +0100
+
+    update plots
+
+commit b1ef4c743a8ed8fb84e0ef4d97b9fd5ec48c3d14
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus977.cern.ch>
+Date:   Thu Dec 19 21:30:16 2024 +0100
+
+    Add plots code
+
+commit 85e0b639e6f89b45500219ff32d3677de94cac56
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus945.cern.ch>
+Date:   Wed Dec 18 19:52:42 2024 +0100
+
+    Adding existing files
+
+commit 8a21acad8e1f787355808d2f0232b1f0ecb12af2
+Author: Madalena Blanc Corado Ferreira <mblancco@lxplus945.cern.ch>
+Date:   Wed Dec 18 19:41:03 2024 +0100
+
+    first commit

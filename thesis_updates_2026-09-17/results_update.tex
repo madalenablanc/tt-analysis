@@ -1,0 +1,29 @@
+\section{Updated baseline results}
+The latest saved $\mu\tau_h$ baseline gives expected and observed 95\% CL upper limits of $r<95.0$ and $r<281.6$, respectively. The observed significance is $2.41\sigma$, the expected significance for $r=1$ is $0.046\sigma$, and the best-fit signal strength is $\hat r=99.5$. The recorded signal-plus-background fit has status zero and covariance quality three.
+
+The $\tau_h\tau_h$ templates were rebuilt using the event selection and normalization shared with the channel's kinematic distributions, replacing the previous fixed background-yield rescaling. The corresponding saved outputs give expected and observed limits of $r<30.9$ and $r<30.5$, with $\hat r\simeq0$ and observed significance zero. The combined outputs give expected and observed limits of $r<24.9$ and $r<53.0$, $\hat r=14.5$, and observed significance $1.06\sigma$.
+
+These TauTau and combined outputs remain provisional: the TauTau fit cannot determine uncertainties for all parameters, and the combined fit has covariance failures with the TauTau QCD normalization near its lower bound and the TauTau top-background normalization at its upper bound. They therefore do not yet establish validated combined limits or a quantitative sensitivity gain. In particular, the printed fit errors must not be interpreted as reliable confidence intervals.
+
+\input{results_table.tex}
+
+The observed MuTau limit is weaker than its expected limit. In the provisional TauTau output, the observed limit is instead slightly stronger than the median expected limit. The expected limits remain well above $r=1$, and the MuTau result does not establish evidence for the Standard Model signal.
+
+\section{Dependence on MuTau BDT binning}
+The binning study keeps the TauTau templates and nuisance definitions fixed while changing only the MuTau BDT bins. The baseline uses the original binning; merge2 and merge4 combine groups of adjacent bins. The supported variant merges bins using the expected DY and QCD template support, requiring an effective event count of at least one for each component. The bin choice does not use the observed data. Rebinning preserves the integrated template yields and their summed statistical variances.
+
+\input{binning_table.tex}
+
+Relative to the baseline, the MuTau median expected limit increases by approximately 3.2\% for merge2, 30.0\% for merge4, and 98.9\% for supported. The corresponding observed limits change by approximately 11.0\%, 0.4\%, and 29.4\%. Thus modest merging gives a small change in expected sensitivity, but stronger merging substantially weakens it. The treatment of sparse high-score background templates is consequential and cannot be dismissed as a negligible binning effect.
+
+All combined variants fail the recorded diagnostic. In particular, the merge4 combined expected limit of 244.25 is retained as a diagnostic output, not interpreted as a physical sensitivity result. A numerical fit-valid flag is not a validation of the background model.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.48\textwidth]{figures/baseline_bdt_zoom.pdf}\hfill
+\includegraphics[width=.48\textwidth]{figures/supported_bdt_zoom.pdf}
+\caption{Saved MuTau high-score BDT views for the baseline (left) and supported binning (right). These show the signal-like region used to investigate sparse background templates; signal display factors and vertical-axis conventions are those indicated on the plots.}
+\label{fig:bdt-binning-zoom}
+\end{figure}
+
+\section{Status of fit diagnostics}
+The earlier goodness-of-fit result, $q_{\rm obs}=19.69$ with 500 pseudo-experiments and $p=0.190$, and the earlier nuisance-impact plots have not been established for the updated templates. They describe an earlier configuration and do not validate the normalization-corrected fits reported here. Updated goodness-of-fit and impact studies require a stable fit to the final templates.

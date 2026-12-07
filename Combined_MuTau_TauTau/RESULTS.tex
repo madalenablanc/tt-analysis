@@ -1,0 +1,679 @@
+\documentclass[11pt,twoside]{report}
+
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{adjustbox}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage[htt]{hyphenat}
+\usepackage{etoolbox}
+\usepackage{placeins}
+\pretocmd{\section}{\FloatBarrier}{}{}
+\pretocmd{\chapter}{\FloatBarrier}{}{}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\sloppy
+
+\lstset{
+  basicstyle=\ttfamily\scriptsize,
+  breaklines=true,
+  breakatwhitespace=false,
+  columns=fullflexible,
+  frame=single,
+  backgroundcolor=\color{gray!5},
+  xleftmargin=2pt,
+  xrightmargin=2pt
+}
+
+\newcommand{\code}[1]{\texttt{\small #1}}
+
+\title{Exclusive $\tau^+\tau^-$ Production: Results Summary\\
+\large $\mu\tau_h$ and $\tau_h\tau_h$ Channels}
+\author{}
+\date{}
+
+\begin{document}
+
+\chapter{Overview}
+
+This document summarizes the results, control-region and plots, and the complete
+weight/normalization/selection chain (Phase~0 skimming through Phase~1 selection) for the
+two decay channels of the exclusive $pp\to p(\gamma\gamma\to\tau^+\tau^-)p$ analysis that
+
+$\mu\tau_h$ (Chapter~\ref{ch:mutau}) and
+
+$\tau_h\tau_h$ (Chapter~\ref{ch:tautau}) 
+
+Chapter~\ref{ch:combined} reports the statistical
+combination of the two channels. 
+
+All results use the 2018 UL dataset,
+$\sqrt{s}=13$~TeV, $L = 54.9$~fb$^{-1}$.
+
+%=====================================================================
+\chapter{MuTau Channel}\label{ch:mutau}
+
+\section{Final results: Combine}
+
+Scan~A configuration: AdaBoost BDT, $N=600$ trees, depth $d=2$, per-arm proton selection,
+$\sigma_{\rm SM}=4.7$~fb.
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{lr}
+\toprule
+Quantity & Value \\
+\midrule
+Expected $-2\sigma$            & $r < 37.7$ \\
+Expected $-1\sigma$            & $r < 57.0$ \\
+Expected (median)              & $r < 96.5$ \\
+Expected $+1\sigma$            & $r < 177.3$ \\
+Expected $+2\sigma$            & $r < 292.5$ \\
+Observed                       & $r < 282.4$ \\
+Observed significance          & $2.47\sigma$ \\
+Expected significance (Asimov, $r=1$) & $0.043\sigma$ \\
+Best fit $\hat\mu$             & $100.1$ \\
+\bottomrule
+\end{tabular}
+\caption{$\mu\tau_h$ 95\% CL upper limits on $r=\sigma/\sigma_{\rm SM}$, Scan~A. Source:
+\code{datacards/results.txt}.}
+\end{table}
+
+
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.85\textwidth]{../MuTau_channel/datacards/nuisance_pulls_impacts.pdf}
+\caption{Nuisance-parameter pulls and impacts on $r$.}
+\end{figure}
+
+\section{Samples}
+
+\begin{table}[h!]
+\centering
+\small
+\begin{tabular}{@{}p{3.2cm}p{2.8cm}p{7.5cm}@{}}
+\toprule
+Sample & Role & File \\
+\midrule
+Data & Observed & \code{Data\_2018\_UL\_MuTau\_nano\_merged\_proton\_vars.root} \\
+DY ($Z/\gamma^*\to\ell\ell$, $M>50$~GeV) & MC background & \code{DY\_2018\_UL\_MuTau\_nano\_merged\_pileup\_protons.root} \\
+$t\bar t$ (all decays) & MC background & \code{ttjets\_2018\_UL\_MuTau\_nano\_merged\_pileup\_protons.root} \\
+QCD multijet & Data-driven (SS) & \code{QCD\_2018\_UL\_MuTau\_nano\_merged\_proton\_vars\_new.root} \\
+Signal $\gamma\gamma\to\tau\tau$ (SM) & Signal & \code{MuTau\_sinal\_SM\_2018\_july.root} \\
+\bottomrule
+\end{tabular}
+\caption{$\mu\tau_h$ input samples.}
+\end{table}
+
+
+\section{Phase 0}
+
+Scripts: \code{fase0\_dy.py}, \code{fase0\_ttjets.py}, \code{fase0\_data\_mutau.py},
+\code{fase0\_qcd\_data.py}. Reads NanoAOD (data: certified-lumi filtered; MC: no lumi
+filter); trigger \code{HLT\_IsoMu24==1}; extracts objects and, for MC,
+\code{generator\_weight = Generator\_weight}. No analysis cuts beyond trigger/object
+presence are applied at this stage.
+
+\section{Phase 1}
+
+Scripts: \code{fase1\_dy.py}, \code{fase1\_ttjets.py}, \code{fase1\_data.py},
+\code{fase1\_qcd.py}.
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{ll}
+\toprule
+Cut & Requirement \\
+\midrule
+Muon ID              & tight, \code{mu\_id>=3} (MC) / \code{muon\_id>3} (data) \\
+Tau ID vs.\ jet       & \code{tau\_id1>63} (VVTight) \\
+Tau ID vs.\ electron  & \code{tau\_id2>7} (Tight) \\
+Tau ID vs.\ muon      & \code{tau\_id3>1} (Loose) \\
+$\Delta R(\mu,\tau)$  & $>0.4$ \\
+Acceptance            & $|\eta_\mu|<2.4$, $|\eta_\tau|<2.4$ \\
+$p_T$ thresholds      & $p_T(\mu)>35$~GeV, $p_T(\tau)>100$~GeV \\
+Charge                & opposite sign (QCD: same sign) \\
+\bottomrule
+\end{tabular}
+\caption{$\mu\tau_h$ Phase~1 selection.}
+\end{table}
+
+Per-event scale factors computed in Phase~1: \code{mu\_trig\_sf}, \code{mu\_idiso\_sf},
+\code{mu\_reco\_sf} (nominal + up/down systematic variants).
+
+\section{Weights and MC normalization}
+
+\paragraph{General formula.}
+\[
+\text{weight} = \frac{L\,\sigma}{\Sigma w_{\rm gen}} \times w_{\rm gen,event}
+\times \mathrm{SF}_\mu \times \varepsilon_{\rm proton}
+\]
+
+\paragraph{Sum of generator weights} (from \code{Runs.genEventSumw}, via
+\code{check\_mc\_normalization.py}):
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{lrr}
+\toprule
+Sample & $N_{\rm events}$ & $\Sigma w_{\rm gen}$ \\
+\midrule
+DY     & 195{,}510{,}810 & $3.323\times10^{12}$ \\
+$t\bar t$ & 304{,}895{,}029 & $6.108\times10^{11}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{MC scale factors.}
+DY: $(54900\times6077.22)/3.323\times10^{12} = 1.004\times10^{-4}$.\quad
+$t\bar t$: $(54900\times831.76)/6.108\times10^{11} = 7.476\times10^{-5}$.
+
+\paragraph{Per-sample event weight (Phase 1).}
+
+DY (\code{fase1\_dy.py}):
+\begin{lstlisting}
+event_weight = generator_weight * mu_trig_sf * mu_idiso_sf * mu_reco_sf
+\end{lstlisting}
+
+$t\bar t$ (\code{fase1\_ttjets.py}) uses a hardcoded \code{0.15} factor instead of the raw
+generator weight, equivalent to $L\sigma/\Sigma w_{\rm gen}\times\langle w_{\rm
+gen}\rangle\approx7.476\times10^{-5}\times2000=0.1495\approx0.15$ (agrees to 0.3\%):
+\begin{lstlisting}
+event_weight = 0.15 * mu_trig_sf * mu_idiso_sf * mu_reco_sf
+\end{lstlisting}
+
+Data/QCD: unit weight, real reconstructed PPS protons kept as-is.
+
+Signal (\code{sinal.py}), Original formula in the signal.cpp code:
+\begin{lstlisting}
+weight_sample = L * weight_sm[0] / N_gen           # 54900 * weight_sm[0] / 4,000,000
+weight_factor = weight_sample * mu_trig_sf * mu_idiso_sf * mu_reco_sf
+weight        = weight_factor * rad_damage_weight   # PPS pixel radiation/matching efficiency
+\end{lstlisting}
+The signal contains reconstructed exclusive protons (not pileup-mixed): $\geq1$ proton per
+arm, crossing-angle $\theta_x$ and era-dependent track-fiducial cuts, and the PPS
+radiation-damage/matching efficiency from \code{pixelEfficiencies\_multiRP\_reMiniAOD.root}
+and \code{pixelEfficiencies\_radiation\_reMiniAOD.root}
+
+\paragraph{Proton mixing (background MC only)} -- \code{merge\_pp\_mutau.py}: merges Phase~1
+chunks; mixes random pileup protons from the 2018 proton pool onto DY/$t\bar t$ (data/QCD keep
+real measured protons); applies the measured double-arm acceptance
+$\varepsilon_{\rm proton}=0.245$:
+\begin{lstlisting}
+weight = event_weight * 0.245
+\end{lstlisting}
+
+\paragraph{Weight content of final merged files.}
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{lll}
+\toprule
+Sample & Weight branch content & Value \\
+\midrule
+DY        & \code{generator\_weight * mu\_SFs * 0.245} & $\approx4000$ \\
+$t\bar t$ & \code{0.15 * mu\_SFs * 0.245}              & $\approx0.036$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Plotting-stage scaling} (\code{MuTauPlots\_after.C}):
+\begin{lstlisting}
+const double DY_SCALE = 1.004e-4;   // L*sigma/Sum_w for DY
+const double TTBAR_SCALE = 1.0;     // ttbar weight branch already normalized
+
+TString proton_cut_mc   = "xi_arm1_1 >= 0 && xi_arm2_1 >= 0";
+TString proton_cut_data = "Sum$(proton_multi_arm==0)>0 && Sum$(proton_multi_arm==1)>0";
+
+h_dy->Scale(DY_SCALE);
+h_ttbar->Scale(TTBAR_SCALE);
+\end{lstlisting}
+
+\paragraph{Validation} (\code{validate\_normalization.py}):
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+Sample & Raw events & $\Sigma$ weights & After scale & Final yield \\
+\midrule
+DY        & 1{,}704  & 4{,}836{,}853 & $\times1.004\times10^{-4}$ & \textbf{486} \\
+$t\bar t$ & 26{,}649 & 954           & $\times1.0$                & \textbf{954} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{BDT $\to$ shapes $\to$ datacard $\to$ Combine}
+
+\begin{enumerate}
+\item \textbf{Train} (\code{TMVAClassification.C}): AdaBoost BDT (+Likelihood/Fisher for
+comparison), trained on signal vs.\ DY+$t\bar t$+QCD, using \code{sist\_rap}, \code{acop},
+\code{sist\_pt}, \code{mu\_pt}, \code{tau\_pt}, \code{sist\_mass},
+\code{sist\_mass - sqrt(13000\^{}2*xi1*xi2)}, \code{met\_pt},
+\code{sist\_rap - 0.5*log(xi1/xi2)}.
+\item \textbf{Apply} (\code{run\_bdt\_all.C/.sh}): evaluates the BDT on every sample $\to$
+\code{TMVApp\_<sample>.root} with an \code{MVA\_BDT} histogram each.
+\item \textbf{Shapes} (\code{save\_shapes.cpp}): applies \code{DY\_SCALE}/\code{TTBAR\_SCALE},
+rebins the BDT score automatically (scans from the highest score downward, merges bins until
+expected background $\geq0.5$/bin, fixed before looking at data); writes
+\code{MuTau\_shapes.root} with \code{bdt\_data}, \code{bdt\_sinal}, \code{bdt\_dy},
+\code{bdt\_ttjets}, \code{bdt\_qcd}.
+\item \textbf{Datacard} (\code{datacards/mutau\_bdt\_shape.txt}): single-bin shape datacard, 4
+processes; nuisances for luminosity, tau ID (VSjet/VSe/VSmu), muon trigger/ID/reco, proton
+$\xi$ acceptance, flat DY/$t\bar t$/QCD normalization (\code{*\_norm lnN}),
+\code{autoMCStats 10}, floating \code{beta\_dy}/\code{beta\_tt}/\code{beta\_qcd} in $[0,5]$.
+\item \textbf{Combine}:
+\begin{lstlisting}
+text2workspace.py mutau_bdt_shape.txt -o ws_mutau.root -m 120
+combine -M AsymptoticLimits ws_mutau.root -m 120 -n MuTau --cl 0.95
+combine -M FitDiagnostics   ws_mutau.root -m 120 -n MuTau --saveShapes --saveWithUncertainties --rMin -1 --rMax 1000
+combine -M Significance     ws_mutau.root -m 120 -n MuTau                             # observed
+combine -M Significance     ws_mutau.root -m 120 -n MuTau_exp -t -1 --expectSignal=1  # expected
+\end{lstlisting}
+\end{enumerate}
+Wrapper: \code{bash run\_bdt\_combine.sh}.
+
+\section{Kinematic and BDT-input distributions (post-selection)}
+
+\begin{figure}[h!]
+\centering
+\begin{subfigure}{0.32\textwidth}\includegraphics[width=\linewidth]{../MuTau_channel/plots_shapes/mass.pdf}\caption{Di-tau mass}\end{subfigure}
+\begin{subfigure}{0.32\textwidth}\includegraphics[width=\linewidth]{../MuTau_channel/plots_shapes/mass_difference.pdf}\caption{$M_{\rm reco}-M_{\rm PPS}$}\end{subfigure}
+\begin{subfigure}{0.32\textwidth}\includegraphics[width=\linewidth]{../MuTau_channel/plots_shapes/pt.pdf}\caption{System $p_T$}\end{subfigure}
+
+\begin{subfigure}{0.32\textwidth}\includegraphics[width=\linewidth]{../MuTau_channel/plots_shapes/rapidity.pdf}\caption{System rapidity}\end{subfigure}
+\begin{subfigure}{0.32\textwidth}\includegraphics[width=\linewidth]{../MuTau_channel/plots_shapes/rapidity_matching.pdf}\caption{Rapidity matching}\end{subfigure}
+\begin{subfigure}{0.32\textwidth}\includegraphics[width=\linewidth]{../MuTau_channel/plots_shapes/aco.pdf}\caption{Acoplanarity}\end{subfigure}
+
+\begin{subfigure}{0.32\textwidth}\includegraphics[width=\linewidth]{../MuTau_channel/plots_shapes/muon_pt.pdf}\caption{Muon $p_T$}\end{subfigure}
+\begin{subfigure}{0.32\textwidth}\includegraphics[width=\linewidth]{../MuTau_channel/plots_shapes/tau_pt.pdf}\caption{Tau $p_T$}\end{subfigure}
+\begin{subfigure}{0.32\textwidth}\includegraphics[width=\linewidth]{../MuTau_channel/plots_shapes/met_pt.pdf}\caption{MET}\end{subfigure}
+\caption{$\mu\tau_h$ kinematic distributions used as BDT inputs.}
+\end{figure}
+
+\begin{figure}[h!]
+\centering
+\begin{subfigure}{0.48\textwidth}\includegraphics[width=\linewidth]{../MuTau_channel/plots_shapes/bdt.pdf}\caption{BDT output score}\end{subfigure}
+\hfill
+\begin{subfigure}{0.48\textwidth}\includegraphics[width=\linewidth]{../MuTau_channel/plots_shapes/roc_comparison.pdf}\caption{ROC comparison}\end{subfigure}
+\caption{$\mu\tau_h$ BDT score and ROC comparison.}
+\end{figure}
+
+\section{Control regions}
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.9\textwidth]{../MuTau_channel/output_plots_cr/combined_control_regions.pdf}
+\caption{$\mu\tau_h$ combined DY/QCD/$t\bar t$ control-region summary (mass, acoplanarity, $p_T$,
+rapidity).}
+\end{figure}
+
+\section{File locations and scripts}
+
+EOS: \code{/eos/user/m/mblancco/samples\_2018\_mutau/} (Data, QCD, DY, $t\bar t$),
+\code{/eos/user/m/mblancco/tau\_analysis/MuTau\_channel/} (signal).
+
+\begin{table}[h!]
+\centering
+\small
+\begin{tabular}{@{}p{4.5cm}p{8.5cm}@{}}
+\toprule
+Script & Purpose \\
+\midrule
+\code{fase0\_data\_mutau.py}, \code{fase0\_dy.py}, \code{fase0\_qcd\_data.py} & Phase~0 skims \\
+\code{fase1\_data.py}, \code{fase1\_dy.py}, \code{fase1\_ttjets.py}, \code{fase1\_qcd.py} & Phase~1 selection + weights \\
+\code{sinal.py} & Signal processing (weight/proton chain) \\
+\code{merge\_pp\_mutau.py} & Merge + pileup-proton mixing + 0.245 acceptance \\
+\code{TMVAClassification.C} & BDT training \\
+\code{run\_bdt\_all.C/.sh} & Apply BDT to every sample \\
+\code{save\_shapes.cpp} & Build Combine shapes \\
+\code{run\_bdt\_combine.sh} & End-to-end train $\to$ apply $\to$ shapes $\to$ datacard $\to$ Combine \\
+\bottomrule
+\end{tabular}
+\caption{$\mu\tau_h$ script reference.}
+\end{table}
+
+%=====================================================================
+\chapter{TauTau Channel}\label{ch:tautau}
+
+\section{Current baseline results (Combine)}
+
+Single-bin/shape BDT datacard (\code{datacards/tautau\_bdt\_shape.txt}), 14 automatically
+rebinned BDT bins (Section~\ref{sec:tautau-bdt}).
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{lr}
+\toprule
+Quantity & Value \\
+\midrule
+Expected 2.5\%                       & $r<34.0$ \\
+Expected 16.0\%                      & $r<48.2$ \\
+Expected (median, 50\%)              & $r<76.3$ \\
+Expected 84.0\%                      & $r<129.7$ \\
+Expected 97.5\%                      & $r<212.7$ \\
+Observed                             & $r<103.3$ \\
+Observed significance                & $0.808\sigma$ \\
+Expected significance (Asimov, $r=1$) & $0.084\sigma$ \\
+Best fit $\hat\mu$                   & $22.36$ \\
+\bottomrule
+\end{tabular}
+\caption{$\tau_h\tau_h$ 95\% CL upper limits. Source: \code{results\_TauTau.txt},
+\code{sig\_obs\_TauTau.log}, \code{sig\_exp\_TauTau.log},
+\code{fitDiagnosticsTauTau.root}.}
+\end{table}
+
+\textbf{Status:} working, not yet as developed as $\mu\tau_h$ -- no significant excess,
+weak expected sensitivity. No evidence for signal.
+
+\section{Samples}
+
+\begin{table}[h!]
+\centering
+\small
+\begin{tabular}{@{}p{3.2cm}p{2.8cm}p{7.5cm}@{}}
+\toprule
+Sample & Role & File \\
+\midrule
+Data & Observed & \code{Data\_2018\_UL\_TauTau\_TauPD\_merged.root} \\
+DY ($M>50$~GeV) & MC background & \code{DY\_2018\_UL\_TauTau\_TauSel\_merged\_pileup\_protons\_TauPD.root} \\
+$t\bar t$ (all decays) & MC background & \code{ttjets\_2018\_UL\_TauTau\_merged\_pileup\_protons\_TauPD.root} \\
+QCD multijet & Data-driven (SS) & \code{QCD\_2018\_UL\_TauTau\_TauPD\_merged.root} \\
+Signal $\gamma\gamma\to\tau\tau$ (SM) & Signal & \code{TauTau\_sinal\_SM\_2018\_july.root} \\
+\bottomrule
+\end{tabular}
+\caption{$\tau_h\tau_h$ input samples.}
+\end{table}
+
+DY: aMC@NLO+Pythia8, $\sigma=6077.22$~pb, 204 source files. $t\bar t$: aMC@NLO+Pythia8,
+$\sigma=831.76$~pb, 354 source files. $L=54{,}900$~pb$^{-1}$. The data-driven chain uses the
+2018 \code{Tau} primary dataset (\code{Tau\_2018\_UL.txt}, per-era A--D); the old
+\code{QCD\_2018\_UL.txt} is the ETau \code{EGamma} list and must \textbf{not} be reused here.
+
+\section{Phase 0}
+
+Scripts: \code{fase0\_data.py} (shared data/QCD skim), \code{fase0\_dy.py},
+\code{fase0\_ttjets.py}. Requires $\geq2$ reconstructed taus
+(\code{Tau\_pt.size()>=2}); double-medium hadronic-tau trigger -- data/QCD use
+\code{HLT\_DoubleMediumChargedIsoPFTauHPS35\_Trk1\_eta2p1\_Reg}, DY/$t\bar t$ use
+\code{HLT\_DoubleMediumChargedIsoPFTauHPS40\_Trk1\_eta2p1\_Reg}; certified-lumi filter on data
+only; for DY, the 100~GeV $p_T$ thresholds are evaluated after the tau-energy-scale
+correction.
+
+\section{Phase 1}
+
+Scripts: \code{fase1\_data.py}, \code{fase1\_qcd.py}, \code{fase1\_dy.py},
+\code{fase1\_ttjets.py} (shared cut logic in \code{tautau\_rdf\_common.py}).
+
+\begin{table}[h!]
+\centering
+\begin{adjustbox}{width=\textwidth}
+\begin{tabular}{lccccccc}
+\toprule
+Sample & Tau ID vs jet & Tau ID vs $e$ & Tau ID vs $\mu$ & Tau $p_T$ & $\Delta R$ & $|\eta|$ & Charge \\
+\midrule
+Data      & $>64$ & $>8$ & $>2$ & both $>100$~GeV & $>0.4$ & $<2.4$ & opposite \\
+QCD       & $>64$ & $>8$ & $>2$ & both $>100$~GeV & $>0.4$ & $<2.4$ & same \\
+$t\bar t$ & $>64$ & $>8$ & $>2$ & both $>100$~GeV & $>0.4$ & $<2.4$ & opposite \\
+DY        & $>64$ & $>8$ & $>2$ & both $>100$~GeV & $>0.4$ & $<2.3$ & opposite \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{$\tau_h\tau_h$ Phase~1 selection (DY uses a slightly tighter $|\eta|<2.3$
+acceptance -- deliberate, documented choice). DY phase~1 also requires $\Delta R>0.4$
+(regenerated from earlier $\Delta R>0.5$ chunks to match the documented selection).}
+\end{table}
+
+Per-event scale factors: \code{tau0\_id\_sf}, \code{tau1\_id\_sf} (per genuine/fake origin via
+\code{Tau\_genPartFlav}), \code{tau0\_trigger\_sf}, \code{tau1\_trigger\_sf} (di-tau trigger,
+genuine hadronic legs); nominal/up/down variations stored.
+
+\section{Weights and MC normalization}
+
+\paragraph{Phase 1 event weight (DY, $t\bar t$).}
+\begin{lstlisting}
+mc_normalization = luminosity_pb * cross_section_pb / sum_gen_weights
+
+event_weight = Generator_weight
+             * mc_normalization
+             * tau0_id_sf * tau1_id_sf
+             * tau0_trigger_sf * tau1_trigger_sf
+\end{lstlisting}
+\code{weight} and \code{event\_weight} hold the same value at the end of Phase~1 (proton
+acceptance not yet applied). \code{sum\_gen\_weights} is \textbf{not} hardcoded: summed live
+from \code{Runs.genEventSumw} across every source file by
+\code{calculate\_mc\_normalization.py} (cached in
+\code{.tautau\_mc\_normalization.json}). Legacy constants \code{1.81} and \code{0.15} are \textbf{not} used for
+TauTau.
+
+\paragraph{Data/QCD.} Unit weight: \code{weight=event\_weight=1}. Real measured PPS proton
+branches kept as-is.
+
+\paragraph{Proton mixing (DY, $t\bar t$ only)} -- \code{merge\_pp\_tautau.py}:
+\begin{enumerate}
+\item Merge every Phase~1 chunk per sample (\code{merge\_final\_samples.sh}).
+\item Keep data/QCD with real PPS proton vectors, unit weight.
+\item Measure the TauTau double-arm pileup-proton acceptance directly from selected data
+(\code{measure\_proton\_acceptance\_tautau.py}) -- \textbf{not} copied from MuTau (0.245) or
+the legacy TauTau constant (0.13).
+\item Mix pileup protons from the shared 2018 proton pool onto DY/$t\bar t$
+\item Apply the measured acceptance:
+\begin{lstlisting}
+weight = event_weight * measured_TauTau_double_arm_proton_acceptance
+\end{lstlisting}
+\end{enumerate}
+
+\paragraph{Signal weight} -- \code{sinal.py}:
+\begin{lstlisting}
+signal_normalization = luminosity_pb / generated_events   # 54,900 / 4,000,000 = 0.013725
+
+weight_sample = signal_normalization * weight_sm[0]
+
+event_weight  = weight_sample * tau0_id_sf * tau1_id_sf
+                              * tau0_trigger_sf * tau1_trigger_sf
+
+weight        = event_weight * pps_efficiency_weight
+\end{lstlisting}
+
+
+The old fixed prefactor \code{0.000013725} was replaced and a new value
+$54900/4000000=0.013725$ is $1000\times$ larger, and a fixed factor alone would also
+discard the event-dependent generator weight \code{weight\_sm[0]}. The signal requires
+$\geq1$ proton per arm, crossing-angle/track-fiducial cuts, and the PPS
+radiation/matching efficiency from the pixel-efficiency maps. The measured TauTau
+pileup-proton acceptance (\code{0.26384365}) applies \emph{only} to DY/$t\bar t$ pileup
+mixing.
+
+\paragraph{Reference values.}
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{lr}
+\toprule
+Parameter & Value \\
+\midrule
+Luminosity & 54{,}900~pb$^{-1}$ \\
+$\sigma$(DY) & 6077.22~pb \\
+$\sigma(t\bar t)$ & 831.76~pb \\
+Signal generated events & 4{,}000{,}000 \\
+Signal normalization prefactor & 0.013725 \\
+Measured TauTau proton acceptance (bkg pileup mixing) & 0.26384365 (243/921) \\
+Old TauTau constant (deprecated) & 0.13 \\
+MuTau value (not reused for TauTau) & 0.245 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{BDT $\to$ shapes $\to$ datacard $\to$ Combine}\label{sec:tautau-bdt}
+
+\begin{enumerate}
+\item \textbf{Train} (\code{TMVAClassification.C}): signal vs.\ merged DY+$t\bar t$+QCD;
+builds derived proton-matching variables consistently across mixed branch layouts.
+\item \textbf{Apply} (\code{TMVAClassificationApplication.C}, per sample) $\to$
+\code{TMVApp\_<sample>.root}, each with an \code{MVA\_BDT} histogram.
+\item \textbf{Shapes} (\code{save\_shapes.cpp}): writes \code{TauTau\_shapes.root} with
+\code{bdt\_data}, \code{bdt\_sinal}, \code{bdt\_dy}, \code{bdt\_ttjets}, \code{bdt\_qcd}.
+Binning (fixed before looking at data): scan from the highest BDT score downward,
+merge bins until expected background $\geq0.5$/bin. Current baseline: \textbf{14 bins}, edges
+\texttt{-0.8, -0.72, -0.64, -0.56, -0.48, -0.4, -0.32, -0.24, -0.16, -0.08, 0, 0.08, 0.16, 0.32, 0.8}.
+\item \textbf{Datacard} (\code{datacards/tautau\_bdt\_shape.txt}): single-channel shape
+analysis, 4 processes; nuisances \code{Luminosity}, \code{tau\_idVSjet}, \code{tau\_idVSe},
+\code{tau\_idVSmu}, \code{tau\_trig}, \code{xiProton}, \code{dy\_norm}, \code{ttjets\_norm},
+\code{qcd\_norm}, \code{autoMCStats 10}; floating \code{beta\_dy}, \code{beta\_tt},
+\code{beta\_qcd}.
+\item \textbf{Combine}:
+\begin{lstlisting}
+text2workspace.py datacards/tautau_bdt_shape.txt -o datacards/ws_TauTau.root -m 120
+combine -M AsymptoticLimits datacards/ws_TauTau.root -m 120 -n TauTau --cl 0.95
+combine -M FitDiagnostics   datacards/ws_TauTau.root -m 120 -n TauTau --saveShapes --saveWithUncertainties --rMin 0 --rMax 1000
+combine -M Significance     datacards/ws_TauTau.root -m 120 -n TauTau                      # observed
+combine -M Significance     datacards/ws_TauTau.root -m 120 -n TauTau_exp -t -1 --expectSignal=1  # expected
+\end{lstlisting}
+\end{enumerate}
+Wrapper: \code{bash run\_bdt\_combine.sh --through-shapes} (rebuild train/apply/shapes) or
+\code{--combine-only} (reuses existing datacard/shapes).
+
+
+\section{Kinematic distributions (post-selection)}
+
+\begin{figure}[h!]
+\centering
+\begin{subfigure}{0.32\textwidth}\includegraphics[width=\linewidth]{../TauTau_Channel/plots/hist_sist_mass.png}\caption{Di-tau mass}\end{subfigure}
+\begin{subfigure}{0.32\textwidth}\includegraphics[width=\linewidth]{../TauTau_Channel/plots/hist_sist_rap.png}\caption{System rapidity}\end{subfigure}
+\begin{subfigure}{0.32\textwidth}\includegraphics[width=\linewidth]{../TauTau_Channel/normalized_bdt_output.png}\caption{BDT output score}\end{subfigure}
+
+\begin{subfigure}{0.32\textwidth}\includegraphics[width=\linewidth]{../TauTau_Channel/plots/hist_tau0_pt.png}\caption{Leading tau $p_T$}\end{subfigure}
+\begin{subfigure}{0.32\textwidth}\includegraphics[width=\linewidth]{../TauTau_Channel/plots/hist_tau1_pt.png}\caption{Sub-leading tau $p_T$}\end{subfigure}
+\begin{subfigure}{0.32\textwidth}\includegraphics[width=\linewidth]{../TauTau_Channel/plots/hist_tau0_eta.png}\caption{Leading tau $\eta$}\end{subfigure}
+\caption{$\tau_h\tau_h$ kinematic distributions.}
+\end{figure}
+
+\section{Control regions}
+
+Definitions (\code{control\_regions\_summary.txt}), all using \code{tau\_mass} for the
+selection cut itself, though DY plots \code{tau\_mass} (approx.\ 70--100~GeV) while QCD/TT
+plot \code{sist\_mass} (approx.\ 400--1000~GeV):
+\begin{itemize}
+\item \textbf{DY CR:} $M_{\tau_h\tau_h}\in[40,100]$~GeV, $a<0.3$, $|\eta|<2.4$, 2 isolated
+opposite-sign $\tau_h$, $N_{b\text{-jets}}=0$.
+\item \textbf{TT CR:} $\geq1$ b-jet, $a>0.5$, $|\eta|<2.4$, 2 isolated opposite-sign $\tau_h$,
+$M_{\tau_h\tau_h}\in[200,650]$~GeV, $p_T(\tau_h^+\tau_h^-)<125$~GeV.
+\item \textbf{QCD CR:} $M_{\tau_h\tau_h}\in[100,300]$~GeV, $N_{b\text{-jets}}=0$,
+$|\eta|<2.4$, 2 isolated same-sign $\tau_h$, $a>0.8$, $p_T(\tau_h^+\tau_h^-)<75$~GeV.
+\end{itemize}
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.9\textwidth]{../TauTau_Channel/output_plots_cr/combined_control_regions.pdf}
+\caption{$\tau_h\tau_h$ combined DY/QCD/$t\bar t$ control-region summary (mass, acoplanarity,
+$p_T$, rapidity).}
+\end{figure}
+
+The control regions require both OS and SS MC, while the standard DY/$t\bar t$ Phase~1 files
+are OS-only -- dedicated all-sign CR samples are built separately (\code{fase1\_cr\_dy.py},
+\code{fase1\_cr\_ttjets.py}) before running \code{plot\_cr.py}.
+
+\section{File locations and scripts}
+
+EOS: \code{/eos/user/m/mblancco/samples\_2018\_tautau/final\_samples/} (Data, QCD, DY,
+$t\bar t$), \code{/eos/home-m/mblancco/tau\_analysis/TauTau\_Channel/} (signal).
+
+\begin{table}[h!]
+\centering
+\small
+\begin{tabular}{@{}p{5cm}p{8cm}@{}}
+\toprule
+Script & Purpose \\
+\midrule
+\code{generate\_tau\_data\_filelist.sh} & Resolve one valid 2018 \code{Tau} NanoAOD dataset per era \\
+\code{fase0\_data.py} / \code{fase0\_qcd.py} & Shared Phase~0 skim for data/QCD \\
+\code{fase0\_dy.py}, \code{fase0\_ttjets.py} & Phase~0 skims for MC \\
+\code{fase1\_data.py}, \code{fase1\_qcd.py}, \code{fase1\_dy.py}, \code{fase1\_ttjets.py} & Phase~1 selection + weights \\
+\code{tautau\_rdf\_common.py} & Shared cut definitions / RDF helpers \\
+\code{calculate\_mc\_normalization.py} & Computes \code{sum\_gen\_weights} \\
+\code{merge\_final\_samples.sh} & Merge Phase~1 chunks per sample \\
+\code{measure\_proton\_acceptance\_tautau.py} & Measures double-arm pileup-proton acceptance \\
+\code{merge\_pp\_tautau.py} & Mixes pileup protons into DY/$t\bar t$ \\
+\code{sinal.py} & Signal processing \\
+\code{save\_shapes.cpp} & Build Combine shapes \\
+\code{run\_bdt\_combine.sh} & End-to-end train $\to$ apply $\to$ shapes $\to$ datacard $\to$ Combine \\
+\bottomrule
+\end{tabular}
+\caption{$\tau_h\tau_h$ script reference.}
+\end{table}
+
+%=====================================================================
+\chapter{Combined MuTau + TauTau Interpretation}\label{ch:combined}
+
+The two channels are combined statistically in a two-channel Combine setup
+(\code{Combined\_MuTau\_TauTau/}), reusing the \code{MuTau\_shapes.root} and
+\code{TauTau\_shapes.root} shape files and a combined datacard
+(\code{datacards/mutau\_tautau\_bdt\_combined.txt}).
+
+\section{Combined result}
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{lr}
+\toprule
+Quantity & Value \\
+\midrule
+Expected 2.5\%           & 24.17 \\
+Expected 16.0\%          & 34.95 \\
+Expected 50.0\%          & 56.25 \\
+Expected 84.0\%          & 96.16 \\
+Expected 97.5\%          & 158.76 \\
+Observed                 & 125.01 \\
+Observed significance    & $2.21\sigma$ \\
+Expected significance    & $0.094\sigma$ \\
+Best-fit $\hat r$        & 45.33 \\
+\bottomrule
+\end{tabular}
+\caption{Combined $\mu\tau_h+\tau_h\tau_h$ result (tag \code{MuTauTauTau}). Source:
+\code{results\_MuTauTauTau.txt}.}
+\end{table}
+
+
+The combination slightly improves the median expected limit relative to either other channel alone.
+The observed excess remains driven mainly by $\mu\tau_h$; $\tau_h\tau_h$ does not add a
+strong observed excess, and the combined observed significance ($2.21\sigma$) is below the
+$\mu\tau_h$-only observed significance ($2.47\sigma$).
+
+\section{Nuisance correlation model}
+
+\textbf{Correlated} across channels (same underlying calibration/detector model):
+\code{Luminosity}, \code{tau\_idVSjet}, \code{tau\_idVSe}, \code{tau\_idVSmu},
+\code{xiProton}.
+
+\textbf{Decorrelated} (channel-specific control regions or object types):
+\code{Mu\_trig}, \code{Mu\_idiso}, \code{Mu\_reco} (muon-only, $\mu\tau_h$);
+\code{tau\_trig} (TauTau-specific di-tau trigger treatment); background normalizations
+\code{mutau\_*\_norm} / \code{tautau\_*\_norm}; \code{rateParam}s
+\code{beta\_*\_mutau} / \code{beta\_*\_tautau}.
+
+
+\section{Combine chain}
+
+\begin{lstlisting}
+text2workspace.py datacards/mutau_tautau_bdt_combined.txt -o datacards/ws_MuTauTauTau.root -m 120
+combine -M AsymptoticLimits datacards/ws_MuTauTauTau.root -m 120 -n MuTauTauTau --cl 0.95
+combine -M FitDiagnostics   datacards/ws_MuTauTauTau.root -m 120 -n MuTauTauTau --saveShapes --saveWithUncertainties
+combine -M Significance     datacards/ws_MuTauTauTau.root -m 120 -n MuTauTauTau
+combine -M Significance     datacards/ws_MuTauTauTau.root -m 120 -n MuTauTauTau_exp -t -1 --expectSignal=1
+\end{lstlisting}
+Wrapper: \code{bash run\_combined\_combine.sh}.
+
+\end{document}

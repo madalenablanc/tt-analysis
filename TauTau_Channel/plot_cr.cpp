@@ -1,3 +1,4 @@
+#include <cstdio>
 #include <iostream>
 #include <cmath>
 #include "TApplication.h"
@@ -557,6 +558,27 @@ double pt_diTau = sqrt(px_sys*px_sys + py_sys*py_sys);
 
     cout << "Creating plots..." << endl;
     gSystem->Exec("mkdir -p output_plots");
+
+    // ---- Control-region yields and chi2 (printout only) ----
+    auto crSummary = [](const char* name, TH1D& d, TH1D& dy, TH1D& tt, TH1D& qcd) {
+        int n = d.GetNbinsX();
+        double nd  = d.Integral(0, n+1);
+        double ndy = dy.Integral(0, n+1), ntt = tt.Integral(0, n+1), nq = qcd.Integral(0, n+1);
+        double chi2 = 0; int ndf = 0;
+        for (int i = 1; i <= n; ++i) {
+            double b  = dy.GetBinContent(i) + tt.GetBinContent(i) + qcd.GetBinContent(i);
+            double e2 = d.GetBinError(i)*d.GetBinError(i) + dy.GetBinError(i)*dy.GetBinError(i)
+                      + tt.GetBinError(i)*tt.GetBinError(i) + qcd.GetBinError(i)*qcd.GetBinError(i);
+            if (e2 <= 0) continue;
+            chi2 += (d.GetBinContent(i) - b)*(d.GetBinContent(i) - b) / e2;
+            ++ndf;
+        }
+        printf("%-6s data=%7.0f  DY=%8.1f  tt=%8.1f  QCD=%7.1f  total=%8.1f  data/bkg=%.2f  chi2/ndf=%.1f/%d\n",
+               name, nd, ndy, ntt, nq, ndy+ntt+nq, nd/(ndy+ntt+nq), chi2, ndf);
+    };
+    crSummary("DY",  h_m_data_DY,  h_m_dy_DY,  h_m_ttjets_DY,  h_m_qcd_DY);
+    crSummary("TT",  h_m_data_TT,  h_m_dy_TT,  h_m_ttjets_TT,  h_m_qcd_TT);
+    crSummary("QCD", h_m_data_QCD, h_m_dy_QCD, h_m_ttjets_QCD, h_m_qcd_QCD);
 
     // ====================================
     // DY Control Region - Acoplanarity

@@ -90,13 +90,9 @@ run-training: $(TMVA_TRAINING)
 	@echo "BDT training complete."
 
 # Step 2: TMVA Application
-run-application: $(TMVA_APPLICATION)
-	@echo "=== BDT APPLICATION ==="
-	./$(TMVA_APPLICATION) -t dy
-	./$(TMVA_APPLICATION) -t ttjets
-	./$(TMVA_APPLICATION) -t qcd
-	./$(TMVA_APPLICATION) -t signal
-	./$(TMVA_APPLICATION) -t data
+run-application:
+	@echo "=== BDT APPLICATION (plot_m selection and weights) ==="
+	python3 apply_bdt.py
 	@echo "BDT application complete."
 
 # Step 3: BDT Output Processing

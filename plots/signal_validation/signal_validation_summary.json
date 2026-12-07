@@ -1,0 +1,113 @@
+{
+  "samples": [
+    {
+      "input_root_file": "/Users/utilizador/cernbox/samples_2018_tautau/fase0_2/ttJetscode_GammaGammaTauTau_SignalMC_SM_18UL_23k_NANOAODSIM_fase0_no_pileups.root",
+      "sha256": "37a7a5c26f583682c095f2a09c7700975c9d099f52d24f63eeef243b41fbc77a",
+      "tree": "tree",
+      "branch_types": {
+        "invariant_mass_tt_pair": "double",
+        "p_invariant_mass": "double",
+        "tt_rapidity": "double",
+        "p_rapidity": "double"
+      },
+      "selection": "All entries of the existing 'tree' skim; no additional cuts or weights. Producer: len(Tau_pt) >= 2 AND HLT_DoubleMediumChargedIsoPFTauHPS40_Trk1_eta2p1_Reg == 1 AND max(Proton_multiRP_xi[Proton_multiRP_arm == 0]) > 0 AND max(Proton_multiRP_xi[Proton_multiRP_arm == 1]) > 0. Select the largest xi in each arm; use tau indices 0 and 1.",
+      "pileup_protons": false,
+      "selected_events": 127,
+      "pearson_rho": {
+        "mass": 0.5444835936606872,
+        "rapidity": 0.7401804578401374
+      },
+      "ranges": {
+        "invariant_mass_tt_pair": [
+          146.67717435648612,
+          916.5324945874962
+        ],
+        "p_invariant_mass": [
+          456.6996831991074,
+          1434.3405788590883
+        ],
+        "tt_rapidity": [
+          -0.6798501727580686,
+          0.6279447702221364
+        ],
+        "p_rapidity": [
+          -0.6637995073893361,
+          0.46967602346245635
+        ]
+      },
+      "outputs": [
+        "/Users/utilizador/cernbox/tau_analysis/plots/signal_validation/signal_mass_central_vs_pps.pdf",
+        "/Users/utilizador/cernbox/tau_analysis/plots/signal_validation/signal_mass_central_vs_pps.png",
+        "/Users/utilizador/cernbox/tau_analysis/plots/signal_validation/signal_rapidity_central_vs_pps.pdf",
+        "/Users/utilizador/cernbox/tau_analysis/plots/signal_validation/signal_rapidity_central_vs_pps.png"
+      ]
+    },
+    {
+      "input_root_file": "/Users/utilizador/cernbox/samples_2018_tautau/fase0_2/ttJetsCode_GammaGammaTauTau_SignalMC_SM_18UL_23k_NANOAODSIM_fase0.root",
+      "sha256": "39833401d010df859f740e493f84c9560fc39a945cb6c7429c5a61204ce103a3",
+      "tree": "tree",
+      "branch_types": {
+        "invariant_mass_tt_pair": "double",
+        "p_invariant_mass": "double",
+        "tt_rapidity": "double",
+        "p_rapidity": "double"
+      },
+      "selection": "All entries of the existing 'tree' skim; no additional cuts or weights. Producer: len(Tau_pt) >= 2 AND HLT_DoubleMediumChargedIsoPFTauHPS40_Trk1_eta2p1_Reg == 1 AND max(Proton_multiRP_xi[Proton_multiRP_arm == 0]) > 0 AND max(Proton_multiRP_xi[Proton_multiRP_arm == 1]) > 0. Select the largest xi in each arm; use tau indices 0 and 1.",
+      "pileup_protons": true,
+      "selected_events": 294,
+      "pearson_rho": {
+        "mass": 0.06654113479888257,
+        "rapidity": 0.2062201547551659
+      },
+      "ranges": {
+        "invariant_mass_tt_pair": [
+          40.346446869553795,
+          1006.0187029981334
+        ],
+        "p_invariant_mass": [
+          475.17313319697314,
+          2095.0724316206074
+        ],
+        "tt_rapidity": [
+          -1.0023624473643207,
+          1.2057499927819586
+        ],
+        "p_rapidity": [
+          -0.8452114983145269,
+          0.6315161354820892
+        ]
+      },
+      "outputs": [
+        "/Users/utilizador/cernbox/tau_analysis/plots/signal_validation/signal_mass_central_vs_pps_pileup.pdf",
+        "/Users/utilizador/cernbox/tau_analysis/plots/signal_validation/signal_mass_central_vs_pps_pileup.png",
+        "/Users/utilizador/cernbox/tau_analysis/plots/signal_validation/signal_rapidity_central_vs_pps_pileup.pdf",
+        "/Users/utilizador/cernbox/tau_analysis/plots/signal_validation/signal_rapidity_central_vs_pps_pileup.png"
+      ]
+    }
+  ],
+  "historical_count_note": "Requested historical reference: 294 no-pileup events. Recovered documentation/plots.pdf slide 3 instead lists 294 original-signal events and 127 no-pileup events; updates/25_02_02.pdf records an earlier 700/508 version. The current producer reads a 25k NoPileupProtons source despite the skim's 23k filename. Counts are never adjusted to match a reference.",
+  "plot_axis_ranges": {
+    "invariant_mass_tt_pair": [
+      0.0,
+      1100
+    ],
+    "p_invariant_mass": [
+      300,
+      2200
+    ],
+    "tt_rapidity": [
+      -1.4000000000000001,
+      1.4000000000000001
+    ],
+    "p_rapidity": [
+      -1.4000000000000001,
+      1.4000000000000001
+    ]
+  },
+  "plot_type": "event-by-event scatter, unweighted",
+  "software": {
+    "numpy": "2.5.3",
+    "uproot": "5.7.6",
+    "matplotlib": "3.11.2"
+  }
+}
